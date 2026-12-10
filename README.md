@@ -59,6 +59,6 @@ python -m venv .venv
 
 소스만 받은 환경의 전체 검색 실행을 보장하는 명령이 아닙니다. 사진 OCR에는 별도 Tesseract 영어 데이터, 새 임베딩·설명 생성에는 해당 API 사용 조건과 키가 필요합니다. 생성은 동의와 버튼으로 시작합니다. 공개 데모 주소는 제공하지 않습니다.
 
-[준비 순서·자료별 필수 조건](RUN_AND_DATA_GUIDE_KO.md) · 이번 확인 범위（원기록의 미포함 자료: `docs/VERIFICATION.md`） · [서비스 코드](streamlit_trapfinder.py) · [공통 runtime](trapfinder.ipynb)
+[준비 순서·자료별 필수 조건](RUN_AND_DATA_GUIDE_KO.md) · [이번 확인 범위](docs/VERIFICATION.md) · [서비스 코드](streamlit_trapfinder.py) · [공통 runtime](trapfinder.ipynb)
 
 데이터는 [The Atticus Project CUAD v1](https://www.atticusprojectai.org/cuad/)이며 공식 데이터 안내의 CC BY 4.0 조건을 따릅니다. [출처·포함 범위](DATA_SOURCES.md)에 원문 근거와 가공 범위를 기록했습니다. 프로젝트 코드 전체에 새 라이선스를 부여하지 않습니다.
