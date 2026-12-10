@@ -1,0 +1,60 @@
+{
+  "requests": 3,
+  "maximum_approved_requests": 4,
+  "per_question_attempts": {
+    "law": 1,
+    "renewal": 2
+  },
+  "requests_detail": [
+    {
+      "question": "law",
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "returned_model": "gemini-3.5-flash-lite",
+      "seconds": 2.251343600000837,
+      "input_tokens": 981,
+      "output_tokens_including_reasoning": 205,
+      "reasoning_tokens": null,
+      "reasoning_field_status": "미제공",
+      "finish_reason": "stop",
+      "estimated_usd": "0.0008068"
+    },
+    {
+      "question": "renewal",
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "returned_model": "gemini-3.5-flash-lite",
+      "seconds": 2.005046600010246,
+      "input_tokens": 1586,
+      "output_tokens_including_reasoning": 181,
+      "reasoning_tokens": null,
+      "reasoning_field_status": "미제공",
+      "finish_reason": "stop",
+      "estimated_usd": "0.0009283"
+    },
+    {
+      "question": "renewal",
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "returned_model": "gemini-3.5-flash-lite",
+      "seconds": 2.6149181999935536,
+      "input_tokens": 1666,
+      "output_tokens_including_reasoning": 248,
+      "reasoning_tokens": null,
+      "reasoning_field_status": "미제공",
+      "finish_reason": "stop",
+      "estimated_usd": "0.0011198"
+    }
+  ],
+  "input_tokens_total": 4233,
+  "completion_tokens_total": 634,
+  "http_seconds_total": 6.8713084000046365,
+  "estimated_total_usd": "0.0028549",
+  "rates_usd_per_million": {
+    "input": "0.30",
+    "output_including_reasoning": "2.50"
+  },
+  "price_source": "https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite",
+  "estimated_not_invoice": true,
+  "reasoning_not_added_twice": true
+}

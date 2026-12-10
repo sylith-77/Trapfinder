@@ -1,0 +1,126 @@
+{
+  "renewal": {
+    "input_scope": "Exact user-provided excerpt; not a new OCR run",
+    "status": "근거 문구 확인",
+    "rows": [
+      {
+        "id": "U1:0-420:renewal:0",
+        "page": 1,
+        "start": 0,
+        "end": 420,
+        "anchor": 0,
+        "kind": "renewal",
+        "fields": {
+          "갱신 방식": "자동 갱신 문구 확인",
+          "갱신 기간 문구": "successive one year"
+        },
+        "quote": "This Agreement will automatically renew for successive one year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term, as applicable, at which point this Agreement will automatically terminate.",
+        "text_version": "OCR"
+      },
+      {
+        "id": "U1:0-420:notice:0",
+        "page": 1,
+        "start": 0,
+        "end": 420,
+        "anchor": 0,
+        "kind": "notice",
+        "fields": {
+          "거절 통지 기한 문구": "30 days prior to the expiration of the Initial Term or Renewal Term",
+          "통지 방법 문구": "written notice"
+        },
+        "quote": "This Agreement will automatically renew for successive one year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term, as applicable, at which point this Agreement will automatically terminate.",
+        "text_version": "OCR"
+      }
+    ],
+    "unrelated_application_missing_label_before": true,
+    "missing_fields_after": []
+  },
+  "stamps": {
+    "evidence": [
+      {
+        "id": "C:cuad-e4446160bf83c2b1f220:58925-60352:renewal:58925",
+        "start": 58925,
+        "end": 60352,
+        "quote": "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for the Renewal Period and, other than the Fee Schedule, all of the terms and conditions of this Agreement shall remain in full force and effect.\n\n     (b) Termination.          -----------\n\n         (i)   Either party may, at its option, terminate this Agreement upon notice to the other party if (A) the other party materially fails to comply with any of the material terms and conditions of this Agreement and (B) if such default has not been cured within thirty (30) days (forty five (45) days if required by the nature of the breach) after written notice to the other party or, if such breach is not curable within thirty (30) days (forty five (45) days if required by the nature of the breach), reasonable efforts and progress are not being made to cure such breach.\n\n         (ii)  This Agreement shall terminate, without notice, (A) upon the institution by or against either party of insolvency, receivership or bankruptcy proceedings or any other proceedings for the settlement of such party's debts, (B) upon either party's making an assignment for the benefit of creditors, or (C) upon either party's dissolution or ceasing to do business.\n\n                                      -17-\n\n     (c) Termination Period.          ------------------",
+        "kind": "renewal",
+        "fields": {
+          "갱신 방식": "조건부/선택 갱신",
+          "갱신 조건 문구": "If MBE notifies the Company of its intent to so renew"
+        },
+        "section": "15.  Term and Termination.",
+        "chunk_section_titles": [
+          "15.  Term and Termination."
+        ],
+        "pdf_page": 13,
+        "chunk_ids": [
+          "acf4a043-481d-5ea6-934f-532daebad202"
+        ]
+      }
+    ],
+    "missing_fields_after": [
+      "갱신 기간 문구",
+      "거절 통지 기한 문구",
+      "신청 통지 기한 문구",
+      "통지 방법 문구"
+    ],
+    "presentation": {
+      "display_status": "일부 정보 확인 필요",
+      "comparison_status": "부분 참고 / 수치 기한 비교 미완료",
+      "warnings": [
+        "적극적 통지가 필요한 조건부 갱신입니다. 검색된 문맥에서 신청 기한은 미확인입니다."
+      ]
+    }
+  },
+  "palmer": {
+    "before": [
+      {
+        "id": "C:cuad-0092a005473605dc3628:11578-13501:law:11617",
+        "start": 11578,
+        "end": 13501,
+        "quote": "Governing Law. This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York. The parties unconditionally and irrevocably consent to the exclusive jurisdiction of the courts located in the State of New York and waive any objection with respect thereto, for the purpose of any action, suit or proceeding arising out of or relating to this Agreement or the transactions contemplated hereby. 5.6. Amendment. This Agreement may not be amended or modified except by an instrument in writing signed by each party hereto. 5.7. No Waiver. The failure of either party to enforce at any time for any period the provisions of or any rights deriving from this Agreement shall not be construed to be a waiver of such provisions or rights or the right of such party thereafter to enforce such provisions, and no waiver shall be binding unless executed in writing by all parties hereto. 5.8. Severability. If any term or other provision of this Agreement is invalid, illegal or incapable of being enforced by any law or public policy, all other terms and provisions of this Agreement shall nevertheless remain in full force and effect so long as the economic or legal substance of the transactions contemplated hereby is not affected in any manner materially adverse to any party. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties hereto shall negotiate in good faith to modify this Agreement so as to effect the original intent of the parties as closely as possible in an acceptable manner in order that the transactions contemplated hereby are consummated as originally contemplated to the greatest extent possible. 5.9. Headings. The descriptive headings contained in this Agreement are for convenience of reference only and shall not affect in any way the meaning or interpretation of this Agreement. 5.10. Counterparts.",
+        "kind": "law",
+        "fields": {
+          "적용 법": "the State of New York",
+          "적용 범위": "검색 문맥의 계약 조항 · 별도 적용 조건 추론 안 함"
+        },
+        "section": "4.2. Upon Termination.",
+        "pdf_page": 5,
+        "chunk_ids": [
+          "08aafebe-d979-57a3-a6c7-d10b7f9c4e21"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "id": "C:cuad-0092a005473605dc3628:11578-13501:law:11617",
+        "start": 11578,
+        "end": 13501,
+        "quote": "Governing Law. This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York. The parties unconditionally and irrevocably consent to the exclusive jurisdiction of the courts located in the State of New York and waive any objection with respect thereto, for the purpose of any action, suit or proceeding arising out of or relating to this Agreement or the transactions contemplated hereby. 5.6. Amendment. This Agreement may not be amended or modified except by an instrument in writing signed by each party hereto. 5.7. No Waiver. The failure of either party to enforce at any time for any period the provisions of or any rights deriving from this Agreement shall not be construed to be a waiver of such provisions or rights or the right of such party thereafter to enforce such provisions, and no waiver shall be binding unless executed in writing by all parties hereto. 5.8. Severability. If any term or other provision of this Agreement is invalid, illegal or incapable of being enforced by any law or public policy, all other terms and provisions of this Agreement shall nevertheless remain in full force and effect so long as the economic or legal substance of the transactions contemplated hereby is not affected in any manner materially adverse to any party. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties hereto shall negotiate in good faith to modify this Agreement so as to effect the original intent of the parties as closely as possible in an acceptable manner in order that the transactions contemplated hereby are consummated as originally contemplated to the greatest extent possible. 5.9. Headings. The descriptive headings contained in this Agreement are for convenience of reference only and shall not affect in any way the meaning or interpretation of this Agreement. 5.10. Counterparts.",
+        "kind": "law",
+        "fields": {
+          "적용 법": "the State of New York",
+          "적용 범위": "검색 문맥의 계약 조항 · 별도 적용 조건 추론 안 함"
+        },
+        "section": "Governing Law",
+        "chunk_section_titles": [
+          "4.2. Upon Termination."
+        ],
+        "pdf_page": 5,
+        "chunk_ids": [
+          "08aafebe-d979-57a3-a6c7-d10b7f9c4e21"
+        ]
+      }
+    ],
+    "legacy_saved_result_display_title_after": "Governing Law"
+  },
+  "law_values": {
+    "user": [
+      "the State of Texas"
+    ],
+    "comparison": [
+      "the State of New York"
+    ]
+  },
+  "live_model_api_calls": 0,
+  "mocked_generation_calls_in_button_test": 2
+}

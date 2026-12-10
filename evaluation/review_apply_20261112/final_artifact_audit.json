@@ -1,0 +1,9 @@
+{
+  "protected_hashes_unchanged": true,
+  "implementation_hashes_match": true,
+  "private_env_excluded": true,
+  "env_tracked_by_git": false,
+  "secret_scan_passed": true,
+  "release_file_count": 173,
+  "zip_creation_executed": false
+}

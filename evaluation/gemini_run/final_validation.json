@@ -1,0 +1,71 @@
+{
+  "checked_at_utc": "2026-11-12T06:53:07.471529+00:00",
+  "status": "passed",
+  "embedding_api_calls_by_this_validation": 0,
+  "qdrant": {
+    "A": {
+      "stored_points": 55810,
+      "sampled_vectors": 10,
+      "minimum_l2_norm": 0.9999999919102509,
+      "maximum_l2_norm": 1.000000005280813,
+      "dimension": 768,
+      "distance": "Cosine",
+      "payload_versions_match": true,
+      "snapshot_record_exists": true
+    },
+    "B": {
+      "stored_points": 25540,
+      "sampled_vectors": 10,
+      "minimum_l2_norm": 0.9999999921173843,
+      "maximum_l2_norm": 1.0000000094898343,
+      "dimension": 768,
+      "distance": "Cosine",
+      "payload_versions_match": true,
+      "snapshot_record_exists": true
+    },
+    "C": {
+      "stored_points": 16249,
+      "sampled_vectors": 10,
+      "minimum_l2_norm": 0.9999999920912656,
+      "maximum_l2_norm": 1.0000000104120772,
+      "dimension": 768,
+      "distance": "Cosine",
+      "payload_versions_match": true,
+      "snapshot_record_exists": true
+    }
+  },
+  "bge_preserved_points": 17652,
+  "fixed_cases": 20,
+  "searches": 60,
+  "top_chunks_each": 20,
+  "top_groups_each": 3,
+  "all_fixed_queries_embedded_with_retrieval_query": true,
+  "unique_fixed_queries": 12,
+  "human_pending_candidates": 145,
+  "human_reviewed_candidates": 0,
+  "fixed_inputs_and_rubric_unchanged": true,
+  "source_compilation": true,
+  "private_key_not_in_report_code_or_logs": true,
+  "private_env_excluded_from_release": true,
+  "zip_created": false,
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+    "httpx": "0.28.1",
+    "qdrant-client": "1.15.1",
+    "transformers": "4.56.2",
+    "tokenizers": "0.22.2",
+    "python-dotenv": "1.1.1"
+  },
+  "files": {
+    "trapfinder.ipynb": "fad0bd7b422992145bb2ec43181a1e9c099e72867ae0db56a0e445655f1e0f51",
+    "verify.py": "43d610ac10032990cc25292acb8f894c64133dfe6d0e786672076abe3c1e21d0",
+    "gemini_backend.py": "291916703849d2fc94b382774ccb2f9c9b86cbd3a12476a56f9c8138667ec9c1",
+    "gemini_workflow.py": "19a685c88d3ea7643d8e9e2a4ad6697b85e7dcf252f8c0f64ad6361c3586b0d4",
+    "requirements.txt": "64debe5f4c60f8db1cdf9a1badeb9eba54556af71e3b8400e060fb8a43e3e686",
+    "package_release.py": "0d42b2e6e5ee51892458d5b03a5537cf10431498910d15064ac0fcf050e0b988"
+  },
+  "final_report_secret_scan_passed": true,
+  "private_env_git_ignored_and_untracked": true,
+  "release_manifest_files": 144
+}

@@ -1,0 +1,17 @@
+{
+  "A": {
+    "approved_ai_complete_visits": 35,
+    "approved_ai_complete_not_displayed_after": 3,
+    "questions_with_approved_ai_complete_displayed_after": 19
+  },
+  "B": {
+    "approved_ai_complete_visits": 43,
+    "approved_ai_complete_not_displayed_after": 10,
+    "questions_with_approved_ai_complete_displayed_after": 19
+  },
+  "C": {
+    "approved_ai_complete_visits": 42,
+    "approved_ai_complete_not_displayed_after": 6,
+    "questions_with_approved_ai_complete_displayed_after": 20
+  }
+}

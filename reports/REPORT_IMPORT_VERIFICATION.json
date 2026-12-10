@@ -1,0 +1,33 @@
+{
+  "checked_at_kst": "2026-11-17T20:48:44+09:00",
+  "handoff_archive_sha256": "b90b9499c81eb0c1924feac49359646b72c58de00c7f2f371c7ba4488e1f72b4",
+  "handoff_file_manifest_all_match": true,
+  "report_input_hashes_match_local": true,
+  "canonical_report_source": "Trapfinder_Report_Handoff.zip",
+  "pdf_pages": 11,
+  "docx_table_count": 13,
+  "figure_count": 4,
+  "docx_media_match_figures": true,
+  "stored_final_model_responses_verbatim_in_docx_and_markdown": true,
+  "pdf_visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pdf_visual_observation": "본문·그래프·표·근거ID 표시 확인; 보고서 수정 없음",
+  "separately_attached_docx_identical": true,
+  "separately_attached_pdf_bytes_differ": true,
+  "separately_attached_pdf_normalized_text_identical_all_pages": true,
+  "new_api_calls": 0,
+  "new_evaluations": 0,
+  "new_embeddings": 0,
+  "docker_actions": 0
+}

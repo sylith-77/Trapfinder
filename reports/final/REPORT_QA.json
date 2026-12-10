@@ -1,0 +1,10 @@
+{
+  "pages": 11,
+  "tables": 13,
+  "figures": 4,
+  "visual_review": "all 11 final page images checked; ten unchanged pages matched reviewed image hashes after final diagram correction",
+  "actual_final_responses_verbatim": true,
+  "no_api_calls": true,
+  "no_search_rerun": true,
+  "project_source_not_included": true
+}

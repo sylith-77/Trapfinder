@@ -1,0 +1,27 @@
+{
+  "contract_id": "cuad-c37d7306d8e37539c987",
+  "question": "renewal",
+  "source_text_version": "579818d20eb50a9cb9893ff4dea109b70d2e74094c06489a994506b2079414fa",
+  "target": [
+    9196,
+    10709
+  ],
+  "gap_count": 2,
+  "first_gaps": [
+    [
+      9769,
+      9770,
+      " "
+    ],
+    [
+      10321,
+      10322,
+      " "
+    ]
+  ],
+  "issue": "모든 청크로 전체 비공백 원문을 보유해도, 청크 경계의 공백 때문에 완전 확보로 인정되지 않음",
+  "after_patch_issue_span_capture_level": 2,
+  "source_and_gold_unchanged": true,
+  "search_results_used": false,
+  "scope": "공백 경계 대상 구간의 포함 검증. 해당 계약의 다른 필수 필드까지 완전하다는 판정이 아님."
+}

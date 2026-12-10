@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "fixed_inputs_and_rubric_unchanged": true,
+  "notebook_and_sources_compile": true,
+  "secret_scan_no_key_found": true,
+  "release_manifest_excludes_private_env": true,
+  "zip_created": false,
+  "files": {
+    "trapfinder.ipynb": "c19101898c69a084fa765a3d34a9c4035c367d6fde52d143f2a4e308c98b3604",
+    "verify.py": "434a0990f95d48de8120b3867d41be5f899813186f294dc5fbf9b92d45c0ab07",
+    "gemini_backend.py": "caa2de94805cbc8e8f066121d98512fdbad4932c6556ba1570ddd91e1ffcdfa4",
+    "gemini_workflow.py": "f532d092f129663bfecbd0ae6265e20146f02f8fec025d57dfcd3f1605ee8c25",
+    "README.md": "fc04910452325f9db2d4658e55807811ea466c509ecccbab62f18925d6af93a2",
+    "requirements.txt": "64debe5f4c60f8db1cdf9a1badeb9eba54556af71e3b8400e060fb8a43e3e686"
+  },
+  "libraries": {
+    "httpx": "0.28.1",
+    "qdrant-client": "1.15.1",
+    "transformers": "4.56.2",
+    "tokenizers": "0.22.2",
+    "python-dotenv": "1.1.1"
+  },
+  "phase": "초기 구현·전체 처리 전 검증. 최종 해시는 final_validation.json 참조"
+}

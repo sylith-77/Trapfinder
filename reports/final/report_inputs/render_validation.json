@@ -1,0 +1,12 @@
+{
+  "exception_count": 0,
+  "actual_model_summaries_rendered_verbatim": 2,
+  "both_side_ids_and_quotes_rendered": true,
+  "canonical_uncertainty_warning_rendered": true,
+  "tabs": [
+    "자동 갱신",
+    "준거법"
+  ],
+  "new_generation_requests": 0,
+  "scope": "Streamlit AppTest; direct browser inspection not claimed"
+}

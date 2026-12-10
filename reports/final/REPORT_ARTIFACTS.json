@@ -1,0 +1,78 @@
+{
+  "report_date": "2026-11-17",
+  "author": "맹동영",
+  "source_files": [
+    {
+      "file": "REPORT_METRICS.csv",
+      "sha256": "df38afb4f23f1a095d6e2b58643cea19917dcaf6256f9b97a84065fb7530581a",
+      "bytes": 54627
+    },
+    {
+      "file": "REPORT_NOTES_KO.md",
+      "sha256": "9b12813a16f2ced24cf2ab77722f364481247fb90fd2eedd3d5dc8734acfaa51",
+      "bytes": 22927
+    },
+    {
+      "file": "REPORT_CASES.json",
+      "sha256": "3b704566882c6ac6dc7744cf0dfe08862c2fa06b6c42d5784f4ebd775f892193",
+      "bytes": 47073
+    },
+    {
+      "file": "ACTUAL_GENERATION_RESULTS.json",
+      "sha256": "61e74768a990b8097ef86a56588c3c6fa8b1444605f142e226f18f09832b526e",
+      "bytes": 41756
+    }
+  ],
+  "figure_sources": {
+    "01_service_flow.png": {
+      "source": "REPORT_NOTES_KO.md",
+      "kind": "implementation process diagram"
+    },
+    "02_chunk_counts.png": {
+      "source": "REPORT_METRICS.csv",
+      "metric_ids": [
+        "M0003",
+        "M0009",
+        "M0015"
+      ]
+    },
+    "03_abc_evaluation.png": {
+      "source": "REPORT_METRICS.csv",
+      "metric_ids": [
+        "M0024",
+        "M0032",
+        "M0040",
+        "M0025",
+        "M0033",
+        "M0041"
+      ],
+      "reviewer": "user-approved AI, not independent human"
+    },
+    "04_extraction_before_after.png": {
+      "source": "REPORT_METRICS.csv",
+      "metric_ids": [
+        "M0047",
+        "M0054",
+        "M0048",
+        "M0055",
+        "M0049",
+        "M0056",
+        "M0046",
+        "M0053"
+      ],
+      "scope": "fixed development regression cases"
+    }
+  },
+  "no_new_model_api_calls": true,
+  "no_new_search_evaluation": true,
+  "no_project_zip_created": true,
+  "checks": {
+    "metrics_rows": 109,
+    "cases": 8,
+    "actual_requests": 3,
+    "input_tokens_sum": 4233,
+    "completion_tokens_sum": 634,
+    "estimated_usd": "0.0028549",
+    "chunk_count_sum": 97599
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "inputs_sha256": "dcb5eaa370ed45524b94d0a685e3a22f5a05bb7659dc5a9f8cbf60c970b58dc0",
+  "scope": "Fixed 20. Mark all printed values for the scored field. One conflicting printed value fails that field. For this rubric, renewal scores mode and deadline, not term length, notice method or all exceptions.",
+  "cases": {
+    "law-cuad-0094b7922c39ca90afb0": {
+      "law": "Arizona"
+    },
+    "law-cuad-012f41a40b5469d63c87": {
+      "law": "Massachusetts"
+    },
+    "law-cuad-027a9a2acd010b43a28d": {
+      "law": "Netherlands"
+    },
+    "law-cuad-02b3aa5f899feb785a7b": {
+      "law": "Hong Kong"
+    },
+    "law-cuad-0416add6d3bbfe2d3a70": {
+      "law": "New York"
+    },
+    "law-cuad-08d26757a1a70a0346e6": {
+      "law": "Iowa"
+    },
+    "law-cuad-08fe6648e3e998e6fcfc": {
+      "law": "Ontario and the federal laws of Canada"
+    },
+    "law-cuad-09d33a0638ec027d66bd": {
+      "law": "New York"
+    },
+    "law-cuad-0a5e68f4eec7a716410b": {
+      "law": "Maryland"
+    },
+    "law-cuad-0b851b1aec06acad2a16": {
+      "law": "Ohio"
+    },
+    "renewal-cuad-0fc192a26df5420d470d": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 60,
+        "unit": "day",
+        "qualifier": "no later than",
+        "anchors": [
+          "end of the then applicable term"
+        ]
+      }
+    },
+    "renewal-cuad-100c7e23a034d2eb201d": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 90,
+        "unit": "day",
+        "qualifier": "at least",
+        "anchors": [
+          "expiration of the initial term"
+        ]
+      }
+    },
+    "renewal-cuad-165fa2b16432ddc86d26": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 12,
+        "unit": "month",
+        "qualifier": "no less than",
+        "anchors": [
+          "expiration of the then-current term"
+        ]
+      }
+    },
+    "renewal-cuad-1fe0f6c8d80c53052f72": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 30,
+        "unit": "day",
+        "qualifier": "at least",
+        "anchors": [
+          "expiration of the initial five (5) year term",
+          "one (1) year renewal"
+        ]
+      }
+    },
+    "renewal-cuad-253d979a158ae97dd0b0": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 6,
+        "unit": "month",
+        "qualifier": "at least",
+        "anchors": [
+          "end of the initial term",
+          "then current extension period"
+        ]
+      }
+    },
+    "renewal-cuad-074d19da0978b908d701": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 60,
+        "unit": "day",
+        "qualifier": "at least",
+        "anchors": [
+          "expiration of the then-current term"
+        ]
+      }
+    },
+    "renewal-cuad-21858f3c6414243dae5d": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 90,
+        "unit": "calendar day",
+        "qualifier": "no later than",
+        "anchors": [
+          "expiration of the relevant term"
+        ]
+      }
+    },
+    "renewal-cuad-304715266232ed17d73c": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 15,
+        "unit": "day",
+        "qualifier": "not less than",
+        "anchors": [
+          "end of the respective initial or renewal term"
+        ]
+      }
+    },
+    "renewal-cuad-478b47a5f5d566e16bb3": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 90,
+        "unit": "day",
+        "qualifier": "",
+        "anchors": [
+          "expiration of the original term"
+        ]
+      }
+    },
+    "renewal-cuad-901b2419357b82a31e4a": {
+      "mode": "자동 갱신 문구 확인",
+      "deadline": {
+        "quantity": 90,
+        "unit": "day",
+        "qualifier": "",
+        "anchors": [
+          "expiration of the original term"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "stage": "before_law_fix",
+    "coverage": {
+      "Governing Law total": 437,
+      "Governing Law hit": 241,
+      "Notice Period To Terminate Renewal total": 111,
+      "Notice Period To Terminate Renewal hit": 59
+    }
+  },
+  {
+    "stage": "after_law_fix",
+    "coverage": {
+      "Governing Law total": 437,
+      "Governing Law hit": 246,
+      "Notice Period To Terminate Renewal total": 111,
+      "Notice Period To Terminate Renewal hit": 59
+    }
+  }
+]

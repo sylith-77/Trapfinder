@@ -1,0 +1,13 @@
+{
+  "main_exception_count": 0,
+  "default_C_caption": true,
+  "result_exception_count": 0,
+  "conditional_mode_rendered": true,
+  "application_deadline_rendered": true,
+  "redacted_deadline_unknown_rendered": true,
+  "english_law_translation_rendered": true,
+  "missing_context_warning_rendered": true,
+  "law_scope_conflict_warning_rendered": true,
+  "composite_renewal_warning_rendered": true,
+  "external_api_calls": 0
+}

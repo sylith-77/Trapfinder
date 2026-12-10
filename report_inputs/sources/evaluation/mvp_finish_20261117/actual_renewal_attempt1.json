@@ -1,0 +1,393 @@
+{
+  "question": "renewal",
+  "cache_key": "674e54b5a38b32ac4ee66f38bda3b85d8f02275855e784ac8c4c7dc227669f7c",
+  "checked_at_kst": "2026-11-17T19:11:10+09:00",
+  "input": {
+    "question_id": "renewal",
+    "question": "자동으로 갱신되나요? 갱신을 막으려면 언제, 어떻게 통지하나요?",
+    "sources": [
+      {
+        "id": "USER",
+        "role": "user",
+        "contract_id": "upload:4314c95b5f1e2359ccb1",
+        "label": "사용자 계약",
+        "contract_group_id": null,
+        "source_text_version": null,
+        "evidence": [
+          {
+            "id": "U1",
+            "evidence_id": "U1:0-420:renewal:0",
+            "source_id": "USER",
+            "role": "user",
+            "contract_id": "upload:4314c95b5f1e2359ccb1",
+            "quote": "This Agreement will automatically renew for successive one year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term, as applicable, at which point this Agreement will automatically terminate.",
+            "fields": {
+              "갱신 방식": "자동 갱신 문구 확인",
+              "갱신 기간 문구": "successive one year"
+            },
+            "start": 0,
+            "end": 420,
+            "page": 1,
+            "pdf_page": null
+          },
+          {
+            "id": "U2",
+            "evidence_id": "U1:0-420:notice:0",
+            "source_id": "USER",
+            "role": "user",
+            "contract_id": "upload:4314c95b5f1e2359ccb1",
+            "quote": "This Agreement will automatically renew for successive one year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term, as applicable, at which point this Agreement will automatically terminate.",
+            "fields": {
+              "거절 통지 기한 문구": "30 days prior to the expiration of the Initial Term or Renewal Term",
+              "통지 방법 문구": "written notice"
+            },
+            "start": 0,
+            "end": 420,
+            "page": 1,
+            "pdf_page": null
+          }
+        ],
+        "status": "근거 문구 확인"
+      },
+      {
+        "id": "C1",
+        "role": "cuad",
+        "contract_id": "cuad-e4446160bf83c2b1f220",
+        "label": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement",
+        "contract_group_id": "cuad-e4446160bf83c2b1f220",
+        "source_text_version": "0fec47f78bf4f1f6a230d495bbb23c91106f96cbb2d53f556c0d7ada09c850fc",
+        "evidence": [
+          {
+            "id": "C1E1",
+            "evidence_id": "C:cuad-e4446160bf83c2b1f220:58925-60352:renewal:58925",
+            "source_id": "C1",
+            "role": "cuad",
+            "contract_id": "cuad-e4446160bf83c2b1f220",
+            "quote": "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for the Renewal Period and, other than the Fee Schedule, all of the terms and conditions of this Agreement shall remain in full force and effect.",
+            "fields": {
+              "갱신 방식": "조건부/선택 갱신",
+              "갱신 조건 문구": "If MBE notifies the Company of its intent to so renew"
+            },
+            "start": 58925,
+            "end": 60352,
+            "page": null,
+            "pdf_page": 13
+          }
+        ],
+        "status": "일부 정보 확인 필요"
+      }
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "source_id": "USER",
+        "ref": "U1",
+        "field": "갱신 방식",
+        "value": "자동 갱신 문구 확인"
+      },
+      {
+        "id": "F2",
+        "source_id": "USER",
+        "ref": "U1",
+        "field": "갱신 기간 문구",
+        "value": "successive one year"
+      },
+      {
+        "id": "F3",
+        "source_id": "USER",
+        "ref": "U2",
+        "field": "거절 통지 기한 문구",
+        "value": "30 days prior to the expiration of the Initial Term or Renewal Term"
+      },
+      {
+        "id": "F4",
+        "source_id": "USER",
+        "ref": "U2",
+        "field": "통지 방법 문구",
+        "value": "written notice"
+      },
+      {
+        "id": "F5",
+        "source_id": "C1",
+        "ref": "C1E1",
+        "field": "갱신 방식",
+        "value": "조건부/선택 갱신"
+      },
+      {
+        "id": "F6",
+        "source_id": "C1",
+        "ref": "C1E1",
+        "field": "갱신 조건 문구",
+        "value": "If MBE notifies the Company of its intent to so renew"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "W1",
+        "source_id": "C1",
+        "message": "적극적 통지가 필요한 조건부 갱신입니다. 검색된 문맥에서 신청 기한은 미확인입니다."
+      }
+    ],
+    "comparison_scope": "different_contracts",
+    "prompt_version": "grounded-comparison-ko-v1"
+  },
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "summary_ko",
+      "fact_ids",
+      "user_refs",
+      "case_refs",
+      "warning_codes",
+      "comparison_scope"
+    ],
+    "properties": {
+      "summary_ko": {
+        "type": "string"
+      },
+      "fact_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6"
+          ]
+        },
+        "minItems": 2,
+        "maxItems": 6
+      },
+      "user_refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "U1",
+            "U2"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 2
+      },
+      "case_refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "C1E1"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 1
+      },
+      "warning_codes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "W1"
+          ]
+        },
+        "minItems": 0,
+        "maxItems": 1
+      },
+      "comparison_scope": {
+        "type": "string",
+        "enum": [
+          "different_contracts"
+        ]
+      }
+    }
+  },
+  "response": {
+    "summary_ko": "사용자 계약(U1, U2)은 successive one year 기간으로 자동 갱신되며, 만료 30일 전 written notice로 거절 통지할 수 있습니다. 반면 CUAD 계약(C1E1)은 MBE가 갱신 의사를 통지해야 하는 조건부/선택 갱신 방식이며, 신청 기한은 미확인 상태입니다(W1).",
+    "fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ],
+    "user_refs": [
+      "U1",
+      "U2"
+    ],
+    "case_refs": [
+      "C1E1"
+    ],
+    "warning_codes": [
+      "W1"
+    ],
+    "comparison_scope": "different_contracts"
+  },
+  "metadata": {
+    "transport": "actual_http",
+    "requested_model": "gemini-3.5-flash-lite",
+    "returned_model": "gemini-3.5-flash-lite",
+    "seconds": 2.005046600010246,
+    "http_status": 200,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 181,
+      "prompt_tokens": 1586,
+      "total_tokens": 1767
+    },
+    "input_tokens": 1586,
+    "output_tokens_including_reasoning": 181,
+    "reasoning_tokens": null,
+    "visible_output_tokens": null,
+    "request_id": null
+  },
+  "result": {
+    "status": "생성 완료 · 근거 검증",
+    "summary": "사용자 계약(U1, U2)은 successive one year 기간으로 자동 갱신되며, 만료 30일 전 written notice로 거절 통지할 수 있습니다. 반면 CUAD 계약(C1E1)은 MBE가 갱신 의사를 통지해야 하는 조건부/선택 갱신 방식이며, 신청 기한은 미확인 상태입니다(W1).",
+    "claims": [],
+    "references": [
+      {
+        "id": "U1",
+        "evidence_id": "U1:0-420:renewal:0",
+        "source_id": "USER",
+        "role": "user",
+        "contract_id": "upload:4314c95b5f1e2359ccb1",
+        "quote": "This Agreement will automatically renew for successive one year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term, as applicable, at which point this Agreement will automatically terminate.",
+        "fields": {
+          "갱신 방식": "자동 갱신 문구 확인",
+          "갱신 기간 문구": "successive one year"
+        },
+        "start": 0,
+        "end": 420,
+        "page": 1,
+        "pdf_page": null
+      },
+      {
+        "id": "U2",
+        "evidence_id": "U1:0-420:notice:0",
+        "source_id": "USER",
+        "role": "user",
+        "contract_id": "upload:4314c95b5f1e2359ccb1",
+        "quote": "This Agreement will automatically renew for successive one year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term, as applicable, at which point this Agreement will automatically terminate.",
+        "fields": {
+          "거절 통지 기한 문구": "30 days prior to the expiration of the Initial Term or Renewal Term",
+          "통지 방법 문구": "written notice"
+        },
+        "start": 0,
+        "end": 420,
+        "page": 1,
+        "pdf_page": null
+      },
+      {
+        "id": "C1E1",
+        "evidence_id": "C:cuad-e4446160bf83c2b1f220:58925-60352:renewal:58925",
+        "source_id": "C1",
+        "role": "cuad",
+        "contract_id": "cuad-e4446160bf83c2b1f220",
+        "quote": "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for the Renewal Period and, other than the Fee Schedule, all of the terms and conditions of this Agreement shall remain in full force and effect.",
+        "fields": {
+          "갱신 방식": "조건부/선택 갱신",
+          "갱신 조건 문구": "If MBE notifies the Company of its intent to so renew"
+        },
+        "start": 58925,
+        "end": 60352,
+        "page": null,
+        "pdf_page": 13
+      }
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "source_id": "USER",
+        "ref": "U1",
+        "field": "갱신 방식",
+        "value": "자동 갱신 문구 확인"
+      },
+      {
+        "id": "F2",
+        "source_id": "USER",
+        "ref": "U1",
+        "field": "갱신 기간 문구",
+        "value": "successive one year"
+      },
+      {
+        "id": "F3",
+        "source_id": "USER",
+        "ref": "U2",
+        "field": "거절 통지 기한 문구",
+        "value": "30 days prior to the expiration of the Initial Term or Renewal Term"
+      },
+      {
+        "id": "F4",
+        "source_id": "USER",
+        "ref": "U2",
+        "field": "통지 방법 문구",
+        "value": "written notice"
+      },
+      {
+        "id": "F5",
+        "source_id": "C1",
+        "ref": "C1E1",
+        "field": "갱신 방식",
+        "value": "조건부/선택 갱신"
+      },
+      {
+        "id": "F6",
+        "source_id": "C1",
+        "ref": "C1E1",
+        "field": "갱신 조건 문구",
+        "value": "If MBE notifies the Company of its intent to so renew"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "W1",
+        "source_id": "C1",
+        "message": "적극적 통지가 필요한 조건부 갱신입니다. 검색된 문맥에서 신청 기한은 미확인입니다."
+      }
+    ],
+    "rejected": 0,
+    "checks": [
+      "자동 갱신 조건, 갱신 기간, 예외가 어느 조항에 명시되어 있나요?",
+      "거절 통지의 기한은 며칠이며 어떤 날을 기준으로 계산하나요?",
+      "서면 통지를 어디로, 어떤 방법으로 보내야 하나요?"
+    ],
+    "validation_scope": "IDs, exact structured facts, concrete guards; prose meaning still requires review",
+    "generation": {
+      "transport": "actual_http",
+      "requested_model": "gemini-3.5-flash-lite",
+      "returned_model": "gemini-3.5-flash-lite",
+      "seconds": 2.005046600010246,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 181,
+        "prompt_tokens": 1586,
+        "total_tokens": 1767
+      },
+      "input_tokens": 1586,
+      "output_tokens_including_reasoning": 181,
+      "reasoning_tokens": null,
+      "visible_output_tokens": null,
+      "request_id": null
+    },
+    "cache_key": "674e54b5a38b32ac4ee66f38bda3b85d8f02275855e784ac8c4c7dc227669f7c"
+  },
+  "attempts_for_question": 1,
+  "total_generation_requests": 2,
+  "new_ocr": false,
+  "new_search": false,
+  "new_embeddings": false,
+  "manual_review": {
+    "pass": false,
+    "issues": [
+      "자연어 설명에 최초/갱신 기간 만료 기준이 생략됨",
+      "통지 상대방이 생략됨"
+    ],
+    "reviewer_type": "AI",
+    "not_human_independent_review": true
+  }
+}

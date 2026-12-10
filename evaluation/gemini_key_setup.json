@@ -1,0 +1,14 @@
+{
+  "status": "key_configured",
+  "env_file": "C:\\Users\\human-09\\Documents\\ChatGPT\\LLM\\.env",
+  "existing_settings_preserved": true,
+  "explicit_project_env_load_verified": true,
+  "env_not_git_tracked": true,
+  "private_env_excluded_from_release_manifest": true,
+  "api_calls_this_step": 0,
+  "new_embedding_jobs_started": 0,
+  "zip_created": false,
+  "requested_model": "gemini-embedding-001",
+  "requested_dimension": 768,
+  "model_switch_implemented": true
+}

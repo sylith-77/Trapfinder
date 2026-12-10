@@ -1,0 +1,12 @@
+{
+  "trapfinder.ipynb": "b8ff68eaeaa7753088e2ae8f55e3fce49720681676de79328ba656bb99b271b8",
+  "streamlit_trapfinder.py": "3fd6fb9692ff44faa53facd1c5883d0fbc26dcf025dc71c4b9e58fe7f51d08db",
+  "verify.py": "d4f52d3171eebe913f6cdb53a4d94b58b0ac93e1f3cd5606a84d876307a4e95e",
+  "gemini_backend.py": "f2f6edfeb1c5ed02ac02cb27c41dd06995613b6629b1ce0fe51bff7f24c1d4b9",
+  "review_validation.py": "618d9946a355f96835169bc63d32313a45658daa7ef150ee71458597b93d8007",
+  "test_review_regressions.py": "ec379181eeba516765bbbd405652689fb9e8bcf3e6de2e10aa2c0b2b7a33767d",
+  "package_release.py": "96c7de813ccaccaea0c3b99216a29dc09fd4232fbc1557b8ec2c5adc61dd33f5",
+  "README.md": "68453343d14c700af944d7ade0b34355c364df7eb7f884d05b0a591f991872c1",
+  "CURRENT_STATUS.md": "f8ee78f746b4c7a7621afb56fc584b5b70e353f442eeddebf7ad60aaa94a2c69",
+  ".env.example": "1cec58eaa384b7aecc16145ec3ee8eb4891050f8a074fd35ac2974e7bd2ca216"
+}

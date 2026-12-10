@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "prepared_at_kst": "2026-11-17T20:22:00+09:00",
+  "new_experiments": 0,
+  "cases": [
+    {
+      "case_id": "negative_auto_renewal",
+      "issue": "자동 갱신 부정문 오판",
+      "original_text": "This Agreement does not renew automatically.",
+      "before": {
+        "record_type": "수정 이력 문서의 서술",
+        "reported": "자동 갱신으로 표시",
+        "raw_execution_result": null
+      },
+      "modification": "부정 어순을 먼저 판정하며 긍정 자동 갱신 매칭과 분리",
+      "after": {
+        "record_type": "기존 회귀 테스트 기대값+통과 로그",
+        "expected": "자동 갱신 없음",
+        "test": "test_negative_and_unless_are_different",
+        "raw_execution_result": null
+      },
+      "source_project_paths": [
+        "CURRENT_STATUS.md",
+        "test_review_regressions.py",
+        "evaluation/mvp_finish_20261117/offline_tests.log"
+      ],
+      "limitation": "초기 개별 출력 JSON은 없음. 실제 계약 통계가 아닌 짧은 합성 회귀 반례입니다."
+    },
+    {
+      "case_id": "wrong_law_subject",
+      "issue": "다른 대상의 법을 계약 준거법으로 오판",
+      "original_text": "Any software governed by the laws of Germany is excluded from this Agreement.",
+      "before": {
+        "record_type": "수정 이력 문서의 서술",
+        "reported": "계약 준거법으로 표시",
+        "raw_execution_result": null
+      },
+      "modification": "준거법 표현이 적용되는 계약 주어 확인; 소프트웨어·보증·설립지·관할 등 대상 구분",
+      "after": {
+        "record_type": "기존 회귀 테스트 기대값+통과 로그",
+        "expected_evidence": [],
+        "test": "test_law_subject_exclusions",
+        "raw_execution_result": null
+      },
+      "source_project_paths": [
+        "CURRENT_STATUS.md",
+        "test_review_regressions.py",
+        "evaluation/mvp_finish_20261117/offline_tests.log"
+      ],
+      "limitation": "초기 실제 출력의 필드·근거ID는 미기록; Germany 출력 JSON을 추측하여 추가하지 않음. 합성 반례입니다."
+    },
+    {
+      "case_id": "english_law_retrieved_context",
+      "issue": "English law 및 제목/항번호 문맥의 정상 준거법 누락",
+      "original_text": "22. GENERAL 22.1 This Agreement is governed by and construed in accordance with English law, save where provided otherwise herein. 22.2 The parties irrevocably agree that the courts of England and Wales shall have exclusive jurisdiction to settle any dispute or claim that arises out of or in connection with this Agreement or its subject matter or formation (including non-contractual disputes or claims). 22.3 This Agreement contains all the information which is required to be provided to the Executive under section 1 of the Employment Rights Act 1996. 22.4 As from the effective date of this Agreement, all other agreements or arrangements between the Company or any Group Company relating to the employment of the Executive cease to have effect. This Agreement (and the documents referred to within it, including but not limited to the share plans that the Executive participates in from time to time) comprises the whole agreement between the Executive and the Company relating to the Executive's employment by the Company. 22.5 Each Group Company shall have the right under the Contracts (Rights of Third Parties) Act 1999 to enforce the rights bestowed on it by this Agreement. The consent of a Group Company is not required to amend any terms of this Agreement.",
+      "before": {
+        "record_type": "저장된 표시 판정",
+        "case_id": "law-cuad-012f41a40b5469d63c87",
+        "variant": "B",
+        "check": {
+          "contract_id": "cuad-4dfa897255fc41d7708b",
+          "chunk_ids": [
+            "533c4f0c-deaa-5223-bb40-4c2b97a94587"
+          ],
+          "has_question_evidence": false
+        },
+        "displayed": false,
+        "old_extracted_value": null
+      },
+      "modification": "계약 주어를 유지하며 여섯 준거법 동사 연결·English law·제목/항번호 문맥을 보완",
+      "after": {
+        "case_id": "law-cuad-012f41a40b5469d63c87",
+        "variant": "B",
+        "record": {
+          "contract_id": "cuad-4dfa897255fc41d7708b",
+          "source_text_version": "7a5fbb1185c660bdcdcbdb340f92b50048a49f708ba3ab1051b40c700c0a00a6",
+          "group": "cuad-4dfa897255fc41d7708b",
+          "evidence": [
+            {
+              "id": "C:cuad-4dfa897255fc41d7708b:42832-44103:law:42867",
+              "start": 42832,
+              "end": 44103,
+              "quote": "22. GENERAL 22.1 This Agreement is governed by and construed in accordance with English law, save where provided otherwise herein. 22.2 The parties irrevocably agree that the courts of England and Wales shall have exclusive jurisdiction to settle any dispute or claim that arises out of or in connection with this Agreement or its subject matter or formation (including non-contractual disputes or claims). 22.3 This Agreement contains all the information which is required to be provided to the Executive under section 1 of the Employment Rights Act 1996. 22.4 As from the effective date of this Agreement, all other agreements or arrangements between the Company or any Group Company relating to the employment of the Executive cease to have effect. This Agreement (and the documents referred to within it, including but not limited to the share plans that the Executive participates in from time to time) comprises the whole agreement between the Executive and the Company relating to the Executive's employment by the Company. 22.5 Each Group Company shall have the right under the Contracts (Rights of Third Parties) Act 1999 to enforce the rights bestowed on it by this Agreement. The consent of a Group Company is not required to amend any terms of this Agreement.",
+              "kind": "law",
+              "fields": {
+                "적용 법": "잉글랜드법",
+                "적용 범위": "검색 문맥의 계약 조항 · 별도 적용 조건 추론 안 함"
+              },
+              "section": "21. COLLECTIVE AGREEMENTS",
+              "pdf_page": null,
+              "chunk_ids": [
+                "533c4f0c-deaa-5223-bb40-4c2b97a94587"
+              ]
+            }
+          ],
+          "summary": "22. GENERAL 22.1 This Agreement is governed by and construed in accordance with English law, save where provided otherwise herein. 22.2 The parties irrevocably agree that the court",
+          "display_status": "근거 문구 확인",
+          "comparison_status": "준거법 문구 확인",
+          "warnings": []
+        }
+      },
+      "source_project_paths": [
+        "evaluation/review_apply_20261112/before_display.json",
+        "evaluation/review_apply_20261112/after/display_evidence.json",
+        "test_review_regressions.py",
+        "evaluation/mvp_finish_20261117/offline_tests.log"
+      ],
+      "contract_id": "cuad-4dfa897255fc41d7708b",
+      "limitation": "이 특정 검색 문맥의 전후 기록입니다. 다른 다섯 구문의 개별 수정 전 값은 만들지 않음."
+    },
+    {
+      "case_id": "renewal_notice_cuad-fba2c2aa69244b70d1eb",
+      "issue": "신청 통지와 거절 통지 혼동",
+      "original_text": [
+        "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+        "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+        "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+        "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE."
+      ],
+      "before": {
+        "case_id": "renewal-cuad-074d19da0978b908d701",
+        "variant": "B",
+        "record": {
+          "contract_id": "cuad-fba2c2aa69244b70d1eb",
+          "source_text_version": "6cdfab95eb5b30c0d2d4860c8204b96b36a54cb9e2025c5ceb1457d223afac41",
+          "group": "cuad-fba2c2aa69244b70d1eb",
+          "evidence": [
+            {
+              "id": "C:cuad-fba2c2aa69244b70d1eb:15043-16229:renewal:15186",
+              "start": 15043,
+              "end": 16229,
+              "quote": "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+              "kind": "renewal",
+              "fields": {
+                "갱신 방식": "선택 갱신 문구 확인",
+                "갱신 기간 문구": "successive one (1) year"
+              },
+              "section": "8.1 TERM.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "3e6a265b-6bf8-5710-ba4f-ab823add4e46"
+              ]
+            },
+            {
+              "id": "C:cuad-fba2c2aa69244b70d1eb:15043-16229:renewal:15526",
+              "start": 15043,
+              "end": 16229,
+              "quote": "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+              "kind": "renewal",
+              "fields": {
+                "갱신 방식": "자동 갱신 문구 확인"
+              },
+              "section": "8.1 TERM.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "3e6a265b-6bf8-5710-ba4f-ab823add4e46"
+              ]
+            },
+            {
+              "id": "C:cuad-fba2c2aa69244b70d1eb:15043-16229:notice:15363",
+              "start": 15043,
+              "end": 16229,
+              "quote": "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+              "kind": "notice",
+              "fields": {
+                "거절 통지 기한 문구": "no less than thirty (30) days before the expiration of the term"
+              },
+              "section": "8.1 TERM.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "3e6a265b-6bf8-5710-ba4f-ab823add4e46"
+              ]
+            }
+          ],
+          "summary": "8.1 TERM. The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any "
+        }
+      },
+      "modification": "wishing to renew를 적극적 갱신 신청으로 분류; 여러 갱신 방식 공존 시 복합 갱신/검토 필요를 유지",
+      "after": {
+        "case_id": "renewal-cuad-074d19da0978b908d701",
+        "variant": "B",
+        "record": {
+          "contract_id": "cuad-fba2c2aa69244b70d1eb",
+          "source_text_version": "6cdfab95eb5b30c0d2d4860c8204b96b36a54cb9e2025c5ceb1457d223afac41",
+          "group": "cuad-fba2c2aa69244b70d1eb",
+          "evidence": [
+            {
+              "id": "C:cuad-fba2c2aa69244b70d1eb:15043-16229:renewal:15186",
+              "start": 15043,
+              "end": 16229,
+              "quote": "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+              "kind": "renewal",
+              "fields": {
+                "갱신 방식": "선택 갱신 문구 확인",
+                "갱신 기간 문구": "successive one (1) year"
+              },
+              "section": "8.1 TERM.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "3e6a265b-6bf8-5710-ba4f-ab823add4e46"
+              ]
+            },
+            {
+              "id": "C:cuad-fba2c2aa69244b70d1eb:15043-16229:renewal:15363",
+              "start": 15043,
+              "end": 16229,
+              "quote": "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+              "kind": "renewal",
+              "fields": {
+                "갱신 방식": "조건부/선택 갱신"
+              },
+              "section": "8.1 TERM.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "3e6a265b-6bf8-5710-ba4f-ab823add4e46"
+              ]
+            },
+            {
+              "id": "C:cuad-fba2c2aa69244b70d1eb:15043-16229:renewal:15526",
+              "start": 15043,
+              "end": 16229,
+              "quote": "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+              "kind": "renewal",
+              "fields": {
+                "갱신 방식": "자동 갱신 문구 확인"
+              },
+              "section": "8.1 TERM.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "3e6a265b-6bf8-5710-ba4f-ab823add4e46"
+              ]
+            },
+            {
+              "id": "C:cuad-fba2c2aa69244b70d1eb:15043-16229:notice:15363",
+              "start": 15043,
+              "end": 16229,
+              "quote": "8.1 TERM.  The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any number of successive one (1) year terms by mutual written agreement of the parties prior to the conclusion of the term of this Agreement.  A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.  In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year.\n\nSource: 2THEMART COM INC, 10-12G, 8/26/1999\n\n\n\n\n\n8.2 TERMINATION FOR BREACH.  In addition to other remedies that may be available to it, by providing written notice, a party may immediately terminate this Agreement: (a) if the other party materially breaches this Agreement and fails to cure that breach within sixty (60) days after receiving written notice of the breach, or (b) as provided in Sections 2.2  [INITIAL INFORMATION TRANSFER MECHANISM DEVELOPMENT], 2.4  [RESTRICTIONS ON COMMUNICATIONS], or 12.4.\n\n8.3 TERMINATION FOR CHANGE IN COMPANY STRUCTURE.",
+              "kind": "notice",
+              "fields": {
+                "신청 통지 기한 문구": "no less than thirty (30) days before the expiration of the term",
+                "통지 목적": "갱신 신청·선택"
+              },
+              "section": "8.1 TERM.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "3e6a265b-6bf8-5710-ba4f-ab823add4e46"
+              ]
+            }
+          ],
+          "summary": "8.1 TERM. The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein. This Agreement may be renewed for any ",
+          "display_status": "복합 갱신 / 검토 필요",
+          "comparison_status": "부분 참고 / 수치 기한 비교 미완료",
+          "warnings": [
+            "갱신 신청·선택 통지 기한입니다. 갱신 거절 기한으로 비교하지 않습니다.",
+            "자동 갱신과 합의·선택 갱신 표현이 함께 있습니다. 복합 조항으로 원문 검토가 필요합니다."
+          ]
+        }
+      },
+      "source_project_paths": [
+        "evaluation/review_apply_20261112/before_display.json",
+        "evaluation/review_apply_20261112/after/display_evidence.json",
+        "test_review_regressions.py",
+        "evaluation/mvp_finish_20261117/offline_tests.log"
+      ],
+      "contract_id": "cuad-fba2c2aa69244b70d1eb",
+      "limitation": "30일은 신청 통지입니다. 별도 무통지 자동갱신 문장과의 법적 우선순위를 확정하지 않음."
+    },
+    {
+      "case_id": "renewal_notice_cuad-e4446160bf83c2b1f220",
+      "issue": "조건부 갱신과 위반 시정 기간의 적용 대상 구분",
+      "original_text": [
+        "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for the Renewal Period and, other than the Fee Schedule, all of the terms and conditions of this Agreement shall remain in full force and effect.\n\n     (b) Termination.          -----------\n\n         (i)   Either party may, at its option, terminate this Agreement upon notice to the other party if (A) the other party materially fails to comply with any of the material terms and conditions of this Agreement and (B) if such default has not been cured within thirty (30) days (forty five (45) days if required by the nature of the breach) after written notice to the other party or, if such breach is not curable within thirty (30) days (forty five (45) days if required by the nature of the breach), reasonable efforts and progress are not being made to cure such breach.\n\n         (ii)  This Agreement shall terminate, without notice, (A) upon the institution by or against either party of insolvency, receivership or bankruptcy proceedings or any other proceedings for the settlement of such party's debts, (B) upon either party's making an assignment for the benefit of creditors, or (C) upon either party's dissolution or ceasing to do business.\n\n                                      -17-\n\n     (c) Termination Period.          ------------------"
+      ],
+      "before": {
+        "case_id": "renewal-cuad-100c7e23a034d2eb201d",
+        "variant": "C",
+        "record": {
+          "contract_id": "cuad-e4446160bf83c2b1f220",
+          "source_text_version": "0fec47f78bf4f1f6a230d495bbb23c91106f96cbb2d53f556c0d7ada09c850fc",
+          "group": "cuad-e4446160bf83c2b1f220",
+          "evidence": [
+            {
+              "id": "C:cuad-e4446160bf83c2b1f220:58925-60352:renewal:58925",
+              "start": 58925,
+              "end": 60352,
+              "quote": "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for the Renewal Period and, other than the Fee Schedule, all of the terms and conditions of this Agreement shall remain in full force and effect.\n\n     (b) Termination.          -----------\n\n         (i)   Either party may, at its option, terminate this Agreement upon notice to the other party if (A) the other party materially fails to comply with any of the material terms and conditions of this Agreement and (B) if such default has not been cured within thirty (30) days (forty five (45) days if required by the nature of the breach) after written notice to the other party or, if such breach is not curable within thirty (30) days (forty five (45) days if required by the nature of the breach), reasonable efforts and progress are not being made to cure such breach.\n\n         (ii)  This Agreement shall terminate, without notice, (A) upon the institution by or against either party of insolvency, receivership or bankruptcy proceedings or any other proceedings for the settlement of such party's debts, (B) upon either party's making an assignment for the benefit of creditors, or (C) upon either party's dissolution or ceasing to do business.\n\n                                      -17-\n\n     (c) Termination Period.          ------------------",
+              "kind": "renewal",
+              "fields": {
+                "갱신 방식": "자동 갱신 문구 확인"
+              },
+              "section": "15.  Term and Termination.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "acf4a043-481d-5ea6-934f-532daebad202"
+              ]
+            }
+          ],
+          "summary": "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for t"
+        }
+      },
+      "modification": "If MBE notifies를 조건부/선택 갱신으로 분류; 신청 기한 미확인 경고; 같은 청크의 위반 시정30/45일을 거절/신청 기한으로 옮기지 않음",
+      "after": {
+        "case_id": "renewal-cuad-100c7e23a034d2eb201d",
+        "variant": "C",
+        "record": {
+          "contract_id": "cuad-e4446160bf83c2b1f220",
+          "source_text_version": "0fec47f78bf4f1f6a230d495bbb23c91106f96cbb2d53f556c0d7ada09c850fc",
+          "group": "cuad-e4446160bf83c2b1f220",
+          "evidence": [
+            {
+              "id": "C:cuad-e4446160bf83c2b1f220:58925-60352:renewal:58925",
+              "start": 58925,
+              "end": 60352,
+              "quote": "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for the Renewal Period and, other than the Fee Schedule, all of the terms and conditions of this Agreement shall remain in full force and effect.\n\n     (b) Termination.          -----------\n\n         (i)   Either party may, at its option, terminate this Agreement upon notice to the other party if (A) the other party materially fails to comply with any of the material terms and conditions of this Agreement and (B) if such default has not been cured within thirty (30) days (forty five (45) days if required by the nature of the breach) after written notice to the other party or, if such breach is not curable within thirty (30) days (forty five (45) days if required by the nature of the breach), reasonable efforts and progress are not being made to cure such breach.\n\n         (ii)  This Agreement shall terminate, without notice, (A) upon the institution by or against either party of insolvency, receivership or bankruptcy proceedings or any other proceedings for the settlement of such party's debts, (B) upon either party's making an assignment for the benefit of creditors, or (C) upon either party's dissolution or ceasing to do business.\n\n                                      -17-\n\n     (c) Termination Period.          ------------------",
+              "kind": "renewal",
+              "fields": {
+                "갱신 방식": "조건부/선택 갱신",
+                "갱신 조건 문구": "If MBE notifies the Company of its intent to so renew"
+              },
+              "section": "15.  Term and Termination.",
+              "pdf_page": null,
+              "chunk_ids": [
+                "acf4a043-481d-5ea6-934f-532daebad202"
+              ]
+            }
+          ],
+          "summary": "If MBE notifies the Company of its intent to so renew prior to the end of such initial term or such Renewal Period, the term of this Agreement shall automatically be extended for t",
+          "display_status": "일부 정보 확인 필요",
+          "comparison_status": "부분 참고 / 수치 기한 비교 미완료",
+          "warnings": [
+            "적극적 통지가 필요한 조건부 갱신입니다. 검색된 문맥에서 신청 기한은 미확인입니다."
+          ]
+        }
+      },
+      "source_project_paths": [
+        "evaluation/review_apply_20261112/before_display.json",
+        "evaluation/review_apply_20261112/after/display_evidence.json",
+        "test_review_regressions.py",
+        "evaluation/mvp_finish_20261117/offline_tests.log"
+      ],
+      "contract_id": "cuad-e4446160bf83c2b1f220",
+      "limitation": "시정30/45일을 실제로 거절기한으로 출력했다는 수정 전 기록은 없음. 기록된 오류는 무조건 자동 갱신 분류입니다. 검색 범위 밖 2~6개월을 보충하지 않음."
+    },
+    {
+      "case_id": "evidence_id_collision",
+      "issue": "같은 문장의 갱신·통지 근거 ID 충돌",
+      "original_text": {
+        "renewal": [
+          {
+            "start": 17623,
+            "end": 17946,
+            "quote": "Thereafter, this Agreement shall renew automatically for one (1) additional three (3) year period (the \"Renewal Term\" and collectively, together with the Initial Term, the \"Term\") unless either party provides the other with written notice of non-renewal at least ninety (90) days before the expiration of the Initial Term]."
+          }
+        ],
+        "deadline": [
+          {
+            "start": 17623,
+            "end": 17946,
+            "quote": "Thereafter, this Agreement shall renew automatically for one (1) additional three (3) year period (the \"Renewal Term\" and collectively, together with the Initial Term, the \"Term\") unless either party provides the other with written notice of non-renewal at least ninety (90) days before the expiration of the Initial Term]."
+          }
+        ],
+        "conditions_and_exceptions": [
+          {
+            "start": 17623,
+            "end": 17946,
+            "quote": "Thereafter, this Agreement shall renew automatically for one (1) additional three (3) year period (the \"Renewal Term\" and collectively, together with the Initial Term, the \"Term\") unless either party provides the other with written notice of non-renewal at least ninety (90) days before the expiration of the Initial Term]."
+          }
+        ]
+      },
+      "before": {
+        "case_id": "renewal-cuad-100c7e23a034d2eb201d",
+        "status": "근거 문구 확인",
+        "values": {
+          "갱신 방식": [
+            "자동 갱신 문구 확인"
+          ],
+          "거절 통지 기한 문구": [
+            "at least ninety (90) days before the expiration of the Initial Term"
+          ]
+        },
+        "overlap": {
+          "갱신 방식": true,
+          "거절 통지 기한 문구": true
+        },
+        "correct": {
+          "갱신 방식": true,
+          "거절 통지 기한 문구": true
+        },
+        "unique_evidence_ids": false
+      },
+      "modification": "근거 ID에 항목 종류와 추출 위치를 포함하여 renewal/notice를 분리",
+      "after": {
+        "case_id": "renewal-cuad-100c7e23a034d2eb201d",
+        "status": "근거 문구 확인",
+        "values": {
+          "갱신 방식": [
+            "자동 갱신 문구 확인"
+          ],
+          "거절 통지 기한 문구": [
+            "at least ninety (90) days before the expiration of the Initial Term"
+          ]
+        },
+        "overlap": {
+          "갱신 방식": true,
+          "거절 통지 기한 문구": true
+        },
+        "correct": {
+          "갱신 방식": true,
+          "거절 통지 기한 문구": true
+        },
+        "unique_evidence_ids": true
+      },
+      "source_project_paths": [
+        "evaluation/clause_comparison.json",
+        "evaluation/inputs.json",
+        "CURRENT_STATUS.md"
+      ],
+      "limitation": "before에는 unique_evidence_ids=false가 저장되어 있지만 당시 ID 문자열 목록은 없습니다. 과거 ID를 재구성하지 않음."
+    },
+    {
+      "case_id": "palmer_clause_heading",
+      "issue": "Palmer 준거법 근거의 잘못된 제목",
+      "original_text": "Governing Law. This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York. The parties unconditionally and irrevocably consent to the exclusive jurisdiction of the courts located in the State of New York and waive any objection with respect thereto, for the purpose of any action, suit or proceeding arising out of or relating to this Agreement or the transactions contemplated hereby. 5.6. Amendment. This Agreement may not be amended or modified except by an instrument in writing signed by each party hereto. 5.7. No Waiver. The failure of either party to enforce at any time for any period the provisions of or any rights deriving from this Agreement shall not be construed to be a waiver of such provisions or rights or the right of such party thereafter to enforce such provisions, and no waiver shall be binding unless executed in writing by all parties hereto. 5.8. Severability. If any term or other provision of this Agreement is invalid, illegal or incapable of being enforced by any law or public policy, all other terms and provisions of this Agreement shall nevertheless remain in full force and effect so long as the economic or legal substance of the transactions contemplated hereby is not affected in any manner materially adverse to any party. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties hereto shall negotiate in good faith to modify this Agreement so as to effect the original intent of the parties as closely as possible in an acceptable manner in order that the transactions contemplated hereby are consummated as originally contemplated to the greatest extent possible. 5.9. Headings. The descriptive headings contained in this Agreement are for convenience of reference only and shall not affect in any way the meaning or interpretation of this Agreement. 5.10. Counterparts.",
+      "before": [
+        {
+          "id": "C:cuad-0092a005473605dc3628:11578-13501:law:11617",
+          "start": 11578,
+          "end": 13501,
+          "quote": "Governing Law. This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York. The parties unconditionally and irrevocably consent to the exclusive jurisdiction of the courts located in the State of New York and waive any objection with respect thereto, for the purpose of any action, suit or proceeding arising out of or relating to this Agreement or the transactions contemplated hereby. 5.6. Amendment. This Agreement may not be amended or modified except by an instrument in writing signed by each party hereto. 5.7. No Waiver. The failure of either party to enforce at any time for any period the provisions of or any rights deriving from this Agreement shall not be construed to be a waiver of such provisions or rights or the right of such party thereafter to enforce such provisions, and no waiver shall be binding unless executed in writing by all parties hereto. 5.8. Severability. If any term or other provision of this Agreement is invalid, illegal or incapable of being enforced by any law or public policy, all other terms and provisions of this Agreement shall nevertheless remain in full force and effect so long as the economic or legal substance of the transactions contemplated hereby is not affected in any manner materially adverse to any party. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties hereto shall negotiate in good faith to modify this Agreement so as to effect the original intent of the parties as closely as possible in an acceptable manner in order that the transactions contemplated hereby are consummated as originally contemplated to the greatest extent possible. 5.9. Headings. The descriptive headings contained in this Agreement are for convenience of reference only and shall not affect in any way the meaning or interpretation of this Agreement. 5.10. Counterparts.",
+          "kind": "law",
+          "fields": {
+            "적용 법": "the State of New York",
+            "적용 범위": "검색 문맥의 계약 조항 · 별도 적용 조건 추론 안 함"
+          },
+          "section": "4.2. Upon Termination.",
+          "pdf_page": 5,
+          "chunk_ids": [
+            "08aafebe-d979-57a3-a6c7-d10b7f9c4e21"
+          ]
+        }
+      ],
+      "modification": "검색된 인용문 안의 Governing Law를 근거 제목으로 사용; 원래 chunk_section_titles는 별도로 보존; 검색 범위 밖 조항 번호 추가 안 함",
+      "after": [
+        {
+          "id": "C:cuad-0092a005473605dc3628:11578-13501:law:11617",
+          "start": 11578,
+          "end": 13501,
+          "quote": "Governing Law. This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York. The parties unconditionally and irrevocably consent to the exclusive jurisdiction of the courts located in the State of New York and waive any objection with respect thereto, for the purpose of any action, suit or proceeding arising out of or relating to this Agreement or the transactions contemplated hereby. 5.6. Amendment. This Agreement may not be amended or modified except by an instrument in writing signed by each party hereto. 5.7. No Waiver. The failure of either party to enforce at any time for any period the provisions of or any rights deriving from this Agreement shall not be construed to be a waiver of such provisions or rights or the right of such party thereafter to enforce such provisions, and no waiver shall be binding unless executed in writing by all parties hereto. 5.8. Severability. If any term or other provision of this Agreement is invalid, illegal or incapable of being enforced by any law or public policy, all other terms and provisions of this Agreement shall nevertheless remain in full force and effect so long as the economic or legal substance of the transactions contemplated hereby is not affected in any manner materially adverse to any party. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties hereto shall negotiate in good faith to modify this Agreement so as to effect the original intent of the parties as closely as possible in an acceptable manner in order that the transactions contemplated hereby are consummated as originally contemplated to the greatest extent possible. 5.9. Headings. The descriptive headings contained in this Agreement are for convenience of reference only and shall not affect in any way the meaning or interpretation of this Agreement. 5.10. Counterparts.",
+          "kind": "law",
+          "fields": {
+            "적용 법": "the State of New York",
+            "적용 범위": "검색 문맥의 계약 조항 · 별도 적용 조건 추론 안 함"
+          },
+          "section": "Governing Law",
+          "chunk_section_titles": [
+            "4.2. Upon Termination."
+          ],
+          "pdf_page": 5,
+          "chunk_ids": [
+            "08aafebe-d979-57a3-a6c7-d10b7f9c4e21"
+          ]
+        }
+      ],
+      "source_project_paths": [
+        "evaluation/ui_review_20261116/ui_comparison.json"
+      ],
+      "contract_id": "cuad-0092a005473605dc3628",
+      "preserved_fields": [
+        "id",
+        "start",
+        "end",
+        "quote",
+        "kind",
+        "fields",
+        "pdf_page",
+        "chunk_ids"
+      ]
+    },
+    {
+      "case_id": "unnecessary_application_deadline_ui",
+      "issue": "자동 갱신 계약에 무관한 신청 기한 미확인 표시",
+      "original_text": "This Agreement will automatically renew for successive one year terms (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Charterer or Owner elects not to renew this Agreement by providing the other party with written notice of such election 30 days prior to the expiration of the Initial Term or Renewal Term, as applicable, at which point this Agreement will automatically terminate.",
+      "before": {
+        "unrelated_application_missing_label": true
+      },
+      "modification": "적극적 신청이 필요한 갱신에만 신청 기한 미확인 표시",
+      "after": {
+        "missing_fields": []
+      },
+      "source_project_paths": [
+        "evaluation/ui_review_20261116/ui_comparison.json"
+      ],
+      "limitation": "Stamps의 조건부 갱신에는 미확인 경고를 계속 표시합니다."
+    }
+  ],
+  "interpretation": "수정 이력 서술·기대값/통과 로그·실제 저장 전후 결과를 구분합니다. 기록 없는 초기 출력은 null이며 추측/재실행하지 않았습니다."
+}

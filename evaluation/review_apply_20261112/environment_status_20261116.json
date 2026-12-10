@@ -1,0 +1,7 @@
+{
+  "checked_at_utc": "2026-11-15T23:54:55.238006+00:00",
+  "docker_read_only_status": "Docker Desktop is unable to start",
+  "qdrant_local_http_status": "ReadTimeout",
+  "impact": "2026-11-12에 완료한 실제 검색 검증 기록은 보존. 현재 환경에서 재검색 실행은 미확인.",
+  "mutations": "컨테이너·컬렉션·볼륨·벡터 삭제 및 재생성 없음. 새 임베딩 없음."
+}

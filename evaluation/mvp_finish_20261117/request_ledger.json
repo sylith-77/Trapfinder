@@ -1,0 +1,87 @@
+{
+  "limit_total": 4,
+  "limit_per_question": 2,
+  "attempts": [
+    {
+      "question": "law",
+      "attempt": 1,
+      "started_at_kst": "2026-11-17T19:09:22+09:00",
+      "cache_key": "86ce4ec05ed079830489e566f7c6d05be81e800d2bfffa7e44dbdac9b27684e8",
+      "state": "http_success",
+      "model": "gemini-3.5-flash-lite",
+      "metadata": {
+        "transport": "actual_http",
+        "requested_model": "gemini-3.5-flash-lite",
+        "returned_model": "gemini-3.5-flash-lite",
+        "seconds": 2.251343600000837,
+        "http_status": 200,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 205,
+          "prompt_tokens": 981,
+          "total_tokens": 1186
+        },
+        "input_tokens": 981,
+        "output_tokens_including_reasoning": 205,
+        "reasoning_tokens": null,
+        "visible_output_tokens": null,
+        "request_id": null
+      },
+      "ended_at_kst": "2026-11-17T19:09:24+09:00"
+    },
+    {
+      "question": "renewal",
+      "attempt": 1,
+      "started_at_kst": "2026-11-17T19:11:08+09:00",
+      "cache_key": "674e54b5a38b32ac4ee66f38bda3b85d8f02275855e784ac8c4c7dc227669f7c",
+      "state": "http_success",
+      "model": "gemini-3.5-flash-lite",
+      "metadata": {
+        "transport": "actual_http",
+        "requested_model": "gemini-3.5-flash-lite",
+        "returned_model": "gemini-3.5-flash-lite",
+        "seconds": 2.005046600010246,
+        "http_status": 200,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 181,
+          "prompt_tokens": 1586,
+          "total_tokens": 1767
+        },
+        "input_tokens": 1586,
+        "output_tokens_including_reasoning": 181,
+        "reasoning_tokens": null,
+        "visible_output_tokens": null,
+        "request_id": null
+      },
+      "ended_at_kst": "2026-11-17T19:11:10+09:00"
+    },
+    {
+      "question": "renewal",
+      "attempt": 2,
+      "started_at_kst": "2026-11-17T19:13:17+09:00",
+      "cache_key": "4398f6f26e81a199a5fdf0ca5f1ea70ced8f6df501a48ea17efe661e8cd31aae",
+      "state": "http_success",
+      "model": "gemini-3.5-flash-lite",
+      "metadata": {
+        "transport": "actual_http",
+        "requested_model": "gemini-3.5-flash-lite",
+        "returned_model": "gemini-3.5-flash-lite",
+        "seconds": 2.6149181999935536,
+        "http_status": 200,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 248,
+          "prompt_tokens": 1666,
+          "total_tokens": 1914
+        },
+        "input_tokens": 1666,
+        "output_tokens_including_reasoning": 248,
+        "reasoning_tokens": null,
+        "visible_output_tokens": null,
+        "request_id": null
+      },
+      "ended_at_kst": "2026-11-17T19:13:20+09:00"
+    }
+  ]
+}

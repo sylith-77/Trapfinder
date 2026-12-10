@@ -1,0 +1,16 @@
+{
+  "checked_at_kst": "2026-11-17T19:50:07+09:00",
+  "checks": [
+    {
+      "port": 8501,
+      "http": 200,
+      "body": "ok"
+    },
+    {
+      "port": 8502,
+      "http": 200,
+      "body": "ok"
+    }
+  ],
+  "model_api_calls": 0
+}

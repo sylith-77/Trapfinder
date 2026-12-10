@@ -1,0 +1,31 @@
+{
+  "law": {
+    "pass": true,
+    "reviewer_type": "AI",
+    "human_independent_review": false,
+    "criteria": {
+      "Texas_user_and_New_York_comparison": true,
+      "separate_contracts": true,
+      "governing_law_not_court_jurisdiction": true,
+      "no_recommendation": true,
+      "both_sides_references": true
+    },
+    "note": "모델 원문을 변경하지 않음. 필수 미확인 경고는 모델 문장과 구분하여 프로그램이 항상 표시함."
+  },
+  "renewal": {
+    "pass": true,
+    "reviewer_type": "AI",
+    "human_independent_review": false,
+    "criteria": {
+      "one_year_automatic": true,
+      "initial_and_renewal_expiry": true,
+      "30_days_recipient_written_notice": true,
+      "rejection_vs_affirmative_notice": true,
+      "application_deadline_unknown_warning_kept": true,
+      "no_minimum_or_new_delivery": true,
+      "no_borrowed_cure_deadline": true,
+      "both_sides_references": true
+    },
+    "note": "모델 원문을 변경하지 않음. 필수 미확인 경고는 모델 문장과 구분하여 프로그램이 항상 표시함."
+  }
+}

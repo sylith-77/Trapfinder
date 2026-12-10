@@ -1,0 +1,162 @@
+{
+  "status": "stopped_by_user",
+  "checked_at_kst": "2026-11-12T12:47:36.770623+09:00",
+  "reason": "사용자 요청으로 전체 BGE-small 임베딩 중단. API 모델은 비교 후 결정하며 새 작업은 시작하지 않음.",
+  "model": {
+    "name": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "tokenizer_name": "BAAI/bge-small-en-v1.5",
+    "tokenizer_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "dimension": 384,
+    "input_limit": 512,
+    "pooling": "CLS",
+    "normalize": "L2",
+    "precision": "float32",
+    "transformers": "4.56.2",
+    "tokenizers": "0.22.2",
+    "torch": "2.8.0"
+  },
+  "fixed_inputs_sha256": "dcb5eaa370ed45524b94d0a685e3a22f5a05bb7659dc5a9f8cbf60c970b58dc0",
+  "qdrant_server": {
+    "title": "qdrant - vector search engine",
+    "version": "1.15.5",
+    "commit": "48203e414e4e7f639a6d394fb6e4df695f808e51"
+  },
+  "variants": {
+    "A": {
+      "collection": "trapfinder_a_f9029c238c7108b4912e9250",
+      "index_version": "f9029c238c7108b4912e9250",
+      "total_chunks": 55810,
+      "collection_exists": true,
+      "completed_persisted": 17652,
+      "active_manifest_exists": false,
+      "collection_config": {
+        "params": {
+          "vectors": {
+            "size": 384,
+            "distance": "Cosine"
+          },
+          "shard_number": 1,
+          "replication_factor": 1,
+          "write_consistency_factor": 1,
+          "on_disk_payload": true
+        },
+        "hnsw_config": {
+          "m": 16,
+          "ef_construct": 100,
+          "full_scan_threshold": 10000,
+          "max_indexing_threads": 0,
+          "on_disk": false
+        },
+        "optimizer_config": {
+          "deleted_threshold": 0.2,
+          "vacuum_min_vector_number": 1000,
+          "default_segment_number": 0,
+          "max_segment_size": null,
+          "memmap_threshold": null,
+          "indexing_threshold": 10000,
+          "flush_interval_sec": 5,
+          "max_optimization_threads": null
+        },
+        "wal_config": {
+          "wal_capacity_mb": 32,
+          "wal_segments_ahead": 0,
+          "wal_retain_closed": 1
+        },
+        "quantization_config": null,
+        "strict_mode_config": {
+          "enabled": false
+        }
+      },
+      "first_pending_position_1_based": 17653,
+      "completed_ids_match_contiguous_prefix": true,
+      "unexpected_point_ids": 0,
+      "next_chunk": {
+        "chunk_id": "1569c5a3-82a9-5054-8d62-607cc5a00a00",
+        "contract_id": "cuad-535fccf80b1435577a1e",
+        "source_text_version": "70d818aaac809a4ea97f778473b7235a9601f93c191c8a110595fc360aacb5f9",
+        "char_start": 2978,
+        "char_end": 3581
+      },
+      "saved_payload_sample": [
+        {
+          "id": "c87d70af-9ea3-5016-a5d9-cc5214f27aaa",
+          "payload": {
+            "contract_id": "cuad-001f3c17d54a606ddf3f",
+            "contract_group_id": "cuad-001f3c17d54a606ddf3f",
+            "contract_type": "marketing",
+            "embedding_input_tokens": 121,
+            "model": "BAAI/bge-small-en-v1.5",
+            "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+            "source_text_version": "4c1e19a2f5bf0491cfb0bd243d5a355827686935a049ba9cdf8e0d0ccbfb88b4",
+            "index_version": "f9029c238c7108b4912e9250"
+          }
+        },
+        {
+          "id": "0fa6bc70-1e98-5c6d-9cab-c97d8165cfa6",
+          "payload": {
+            "contract_id": "cuad-535fccf80b1435577a1e",
+            "contract_group_id": "cuad-535fccf80b1435577a1e",
+            "contract_type": "unknown",
+            "embedding_input_tokens": 44,
+            "model": "BAAI/bge-small-en-v1.5",
+            "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+            "source_text_version": "70d818aaac809a4ea97f778473b7235a9601f93c191c8a110595fc360aacb5f9",
+            "index_version": "f9029c238c7108b4912e9250"
+          }
+        }
+      ],
+      "saved_payload_versions_verified": true,
+      "last_periodic_progress_preserved": {
+        "run_id": "95e9cc3137b84d6b8257e5c468aadc9f",
+        "variant": "A",
+        "collection": "trapfinder_a_f9029c238c7108b4912e9250",
+        "completed": 17292,
+        "total": 55810,
+        "reused": 0,
+        "computed": 17292,
+        "encode_seconds": 798.9884636000088,
+        "upsert_seconds": 154.65479500001857,
+        "elapsed_seconds": 968.8202347999995,
+        "batch_size": 12,
+        "model": {
+          "name": "BAAI/bge-small-en-v1.5",
+          "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+          "tokenizer_name": "BAAI/bge-small-en-v1.5",
+          "tokenizer_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+          "dimension": 384,
+          "input_limit": 512,
+          "pooling": "CLS",
+          "normalize": "L2",
+          "precision": "float32",
+          "transformers": "4.56.2",
+          "tokenizers": "0.22.2",
+          "torch": "2.8.0"
+        }
+      }
+    },
+    "B": {
+      "collection": "trapfinder_b_bad4c268300b657b31b23ee2",
+      "index_version": "bad4c268300b657b31b23ee2",
+      "total_chunks": 25540,
+      "collection_exists": false,
+      "completed_persisted": 0,
+      "active_manifest_exists": false
+    },
+    "C": {
+      "collection": "trapfinder_c_2f55d86f6d5a3a5890ba6368",
+      "index_version": "2f55d86f6d5a3a5890ba6368",
+      "total_chunks": 16249,
+      "collection_exists": false,
+      "completed_persisted": 0,
+      "active_manifest_exists": false
+    }
+  },
+  "new_embedding_started": false,
+  "files_collections_volumes_deleted": false,
+  "build_session_interrupted": true,
+  "qdrant_kept_running": true,
+  "docker_compose_ps": "{\"Command\":\"\\\"./entrypoint.sh\\\"\",\"CreatedAt\":\"2026-11-12 12:06:06 +0900 KST\",\"Engine\":\"\",\"ExitCode\":0,\"Health\":\"\",\"ID\":\"306864951aa5\",\"Image\":\"qdrant/qdrant:v1.15.5\",\"Labels\":\"com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=C:\\\\Users\\\\human-09\\\\Documents\\\\ChatGPT\\\\LLM,org.opencontainers.image.description=Official Qdrant image,org.opencontainers.image.title=Qdrant,com.docker.compose.image=sha256:53d8c371bc3ae99e4353897ee594bfcfab7f72c4925f74471ebb34d9f6103a3e,com.docker.compose.project.config_files=C:\\\\Users\\\\human-09\\\\Documents\\\\ChatGPT\\\\LLM\\\\compose.yaml,com.docker.compose.version=5.7.0,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/6333/tcp=127.0.0.1:6333,org.opencontainers.image.url=https://qdrant.com/,org.opencontainers.image.version=v1.15.5,com.docker.compose.depends_on=,com.docker.compose.service=qdrant,org.opencontainers.image.source=https://github.com/qdrant/qdrant,org.opencontainers.image.documentation=https://qdrant.com/docs,com.docker.compose.config-hash=7c96348d61c2df18751b464e78c3a1824075f2bf9d0d967471670d584c26717f,com.docker.compose.container-number=1,com.docker.compose.project=llm,org.opencontainers.image.vendor=Qdrant\",\"LocalVolumes\":\"1\",\"Mounts\":\"llm_cuad_index\",\"Name\":\"llm-qdrant-1\",\"Names\":\"llm-qdrant-1\",\"Networks\":\"llm_default\",\"Ports\":\"127.0.0.1:6333-\\u003e6333/tcp\",\"Project\":\"llm\",\"Publishers\":[{\"URL\":\"127.0.0.1\",\"TargetPort\":6333,\"PublishedPort\":6333,\"Protocol\":\"tcp\"}],\"RunningFor\":\"41 minutes ago\",\"Service\":\"qdrant\",\"Size\":\"0B\",\"State\":\"running\",\"Status\":\"Up 38 minutes\"}\n",
+  "resume_command_if_user_later_selects_same_bge_model": ".\\.venv\\Scripts\\python.exe -u verify.py build --variant all --batch-size 12",
+  "resume_requirements": "같은 모델 SHA·토크나이저·원문·평가 제외 그룹·색인 버전을 유지하고, 사용자 결정 후에만 명령 실행. 완료 포인트를 재사용함."
+}

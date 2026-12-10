@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "A": {
+      "chunks": 55810,
+      "unique_bodies": 55333
+    },
+    "B": {
+      "chunks": 25540,
+      "unique_bodies": 25453
+    },
+    "C": {
+      "chunks": 16249,
+      "unique_bodies": 16213
+    }
+  },
+  "document_chunks_total": 97599,
+  "unique_document_texts": 95513,
+  "unique_fixed_queries": 12,
+  "max_count_tokens_calls_for_corpus_and_fixed_queries": 95525,
+  "cache_reused_by_text_and_model": true,
+  "api_embedding_batch_size_planned": 64,
+  "count_workers_planned": 8,
+  "billing_authorization": "사용자가 유료 API 임베딩 진행을 허용함",
+  "actual_project_quota": "아직 확인되지 않음"
+}

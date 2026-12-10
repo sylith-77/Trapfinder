@@ -1,0 +1,279 @@
+{
+  "question": "law",
+  "cache_key": "86ce4ec05ed079830489e566f7c6d05be81e800d2bfffa7e44dbdac9b27684e8",
+  "checked_at_kst": "2026-11-17T19:10:55+09:00",
+  "input": {
+    "question_id": "law",
+    "question": "이 계약에는 어느 지역의 법이 적용되나요?",
+    "sources": [
+      {
+        "id": "USER",
+        "role": "user",
+        "contract_id": "upload:d581ed91b4a91ba48bdf",
+        "label": "사용자 계약",
+        "contract_group_id": null,
+        "source_text_version": null,
+        "evidence": [
+          {
+            "id": "U1",
+            "evidence_id": "U2:0-100:law:24",
+            "source_id": "USER",
+            "role": "user",
+            "contract_id": "upload:d581ed91b4a91ba48bdf",
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Texas.",
+            "fields": {
+              "적용 법": "the State of Texas"
+            },
+            "start": 0,
+            "end": 100,
+            "page": 2,
+            "pdf_page": null
+          }
+        ],
+        "status": "근거 문구 확인"
+      },
+      {
+        "id": "C1",
+        "role": "cuad",
+        "contract_id": "cuad-0092a005473605dc3628",
+        "label": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+        "contract_group_id": "cuad-0092a005473605dc3628",
+        "source_text_version": "354fd2490b9e3243303d90268452953aa2cf4a0145327cba2969c1d11913c9f4",
+        "evidence": [
+          {
+            "id": "C1E1",
+            "evidence_id": "C:cuad-0092a005473605dc3628:11578-13501:law:11617",
+            "source_id": "C1",
+            "role": "cuad",
+            "contract_id": "cuad-0092a005473605dc3628",
+            "quote": "This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York.",
+            "fields": {
+              "적용 법": "the State of New York"
+            },
+            "start": 11578,
+            "end": 13501,
+            "page": null,
+            "pdf_page": 5
+          }
+        ],
+        "status": "근거 문구 확인"
+      }
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "source_id": "USER",
+        "ref": "U1",
+        "field": "적용 법",
+        "value": "the State of Texas"
+      },
+      {
+        "id": "F2",
+        "source_id": "C1",
+        "ref": "C1E1",
+        "field": "적용 법",
+        "value": "the State of New York"
+      }
+    ],
+    "warnings": [],
+    "comparison_scope": "different_contracts",
+    "prompt_version": "grounded-comparison-ko-v1"
+  },
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "summary_ko",
+      "fact_ids",
+      "user_refs",
+      "case_refs",
+      "warning_codes",
+      "comparison_scope"
+    ],
+    "properties": {
+      "summary_ko": {
+        "type": "string"
+      },
+      "fact_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "F1",
+            "F2"
+          ]
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "user_refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "U1"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 1
+      },
+      "case_refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "C1E1"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 1
+      },
+      "warning_codes": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 0,
+        "maxItems": 0
+      },
+      "comparison_scope": {
+        "type": "string",
+        "enum": [
+          "different_contracts"
+        ]
+      }
+    }
+  },
+  "response": {
+    "summary_ko": "사용자 계약에서는 적용 법으로 the State of Texas를 규정하고 있으며 F1과 U1에 해당한다. CUAD 계약인 PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement에서는 적용 법으로 the State of New York을 규정하며 F2와 C1E1에 해당한다. 두 계약은 서로 다른 준거법을 가진다.",
+    "fact_ids": [
+      "F1",
+      "F2"
+    ],
+    "user_refs": [
+      "U1"
+    ],
+    "case_refs": [
+      "C1E1"
+    ],
+    "warning_codes": [],
+    "comparison_scope": "different_contracts"
+  },
+  "metadata": {
+    "transport": "actual_http",
+    "requested_model": "gemini-3.5-flash-lite",
+    "returned_model": "gemini-3.5-flash-lite",
+    "seconds": 2.251343600000837,
+    "http_status": 200,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 205,
+      "prompt_tokens": 981,
+      "total_tokens": 1186
+    },
+    "input_tokens": 981,
+    "output_tokens_including_reasoning": 205,
+    "reasoning_tokens": null,
+    "visible_output_tokens": null,
+    "request_id": null
+  },
+  "result": {
+    "status": "생성 완료 · 근거 검증",
+    "summary": "사용자 계약에서는 적용 법으로 the State of Texas를 규정하고 있으며 F1과 U1에 해당한다. CUAD 계약인 PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement에서는 적용 법으로 the State of New York을 규정하며 F2와 C1E1에 해당한다. 두 계약은 서로 다른 준거법을 가진다.",
+    "claims": [],
+    "references": [
+      {
+        "id": "U1",
+        "evidence_id": "U2:0-100:law:24",
+        "source_id": "USER",
+        "role": "user",
+        "contract_id": "upload:d581ed91b4a91ba48bdf",
+        "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Texas.",
+        "fields": {
+          "적용 법": "the State of Texas"
+        },
+        "start": 0,
+        "end": 100,
+        "page": 2,
+        "pdf_page": null
+      },
+      {
+        "id": "C1E1",
+        "evidence_id": "C:cuad-0092a005473605dc3628:11578-13501:law:11617",
+        "source_id": "C1",
+        "role": "cuad",
+        "contract_id": "cuad-0092a005473605dc3628",
+        "quote": "This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York.",
+        "fields": {
+          "적용 법": "the State of New York"
+        },
+        "start": 11578,
+        "end": 13501,
+        "page": null,
+        "pdf_page": 5
+      }
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "source_id": "USER",
+        "ref": "U1",
+        "field": "적용 법",
+        "value": "the State of Texas"
+      },
+      {
+        "id": "F2",
+        "source_id": "C1",
+        "ref": "C1E1",
+        "field": "적용 법",
+        "value": "the State of New York"
+      }
+    ],
+    "warnings": [],
+    "rejected": 0,
+    "checks": [
+      "계약에 적용되는 법과 재판 관할이 각각 어느 조항에 명시되어 있나요?",
+      "별도 조항이나 부속 문서가 적용 법의 예외를 정하나요?"
+    ],
+    "validation_scope": "IDs, exact structured facts, concrete guards; prose meaning still requires review",
+    "generation": {
+      "transport": "actual_http",
+      "requested_model": "gemini-3.5-flash-lite",
+      "returned_model": "gemini-3.5-flash-lite",
+      "seconds": 2.251343600000837,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 205,
+        "prompt_tokens": 981,
+        "total_tokens": 1186
+      },
+      "input_tokens": 981,
+      "output_tokens_including_reasoning": 205,
+      "reasoning_tokens": null,
+      "visible_output_tokens": null,
+      "request_id": null
+    },
+    "cache_key": "86ce4ec05ed079830489e566f7c6d05be81e800d2bfffa7e44dbdac9b27684e8"
+  },
+  "attempts_for_question": 1,
+  "total_generation_requests": 1,
+  "new_ocr": false,
+  "new_search": false,
+  "new_embeddings": false,
+  "manual_review": {
+    "pass": true,
+    "reviewer_type": "AI",
+    "human_independent_review": false,
+    "criteria": {
+      "Texas_user_and_New_York_comparison": true,
+      "separate_contracts": true,
+      "governing_law_not_court_jurisdiction": true,
+      "no_recommendation": true,
+      "both_sides_references": true
+    },
+    "note": "모델 원문을 변경하지 않음. 필수 미확인 경고는 모델 문장과 구분하여 프로그램이 항상 표시함."
+  },
+  "reviewed_with_current_validator": true,
+  "recorded_prompt_version": "grounded-comparison-ko-v1"
+}

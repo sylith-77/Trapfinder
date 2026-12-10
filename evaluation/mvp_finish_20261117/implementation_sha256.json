@@ -1,0 +1,13 @@
+{
+  "trapfinder.ipynb": "5de81b6930e948bcaf5c798c073e2f319b50df0c718e27435f577a80aa14233a",
+  "streamlit_trapfinder.py": "cdf80c13ffb7bef5799ec0b62bf7abe142bcd8759b05c7714a378d2dd09c5d7c",
+  "generation_backend.py": "edb28ba8ad4ab11c2595d518262308345f57860e555b8ef5a14bcc0b40506f5e",
+  "generation_demo.py": "f864bbcf94d1ada52426946033cf505789142111f71ec7b440a3a6ac3029e374",
+  "test_generation.py": "bab6c6127b73d4e3d86b716b712fea1abc40fdc32e0112fa423bd5af07ef9511",
+  "test_ui_review.py": "f776cf5faa12294901f7238d1cf65eb9cf21a6d4c295d079c46a16a651d9efef",
+  "review_generated_answers.py": "38fdd5e8663f8c5229452e4cd528bdc365f9e2f43b2744c43de661f57313817c",
+  "README.md": "c9252a7cfe05b0c414631dce28d4c0bc0ae841bf780e127330484753a432d8db",
+  "CURRENT_STATUS.md": "8502d02a8946b74cd14f37b6512bc45ee24957151c63eeec488ec62b607d8eb7",
+  ".env.example": "8d8adeecb0a977a9cd95e054d26d73f9aee125b764cae598601622bfdd98d15f",
+  "package_release.py": "bc6067429df18378c1455c95bbcd8d897fe020b39dc3f13dc4c70a5a7ad82b1a"
+}

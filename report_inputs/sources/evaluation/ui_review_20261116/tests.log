@@ -1,0 +1,28 @@
+test_compare_button_to_mocked_generation_to_visible_claims (test_ui_review.UIReview.test_compare_button_to_mocked_generation_to_visible_claims) ... ok
+test_conditional_and_mixed_keep_application_context (test_ui_review.UIReview.test_conditional_and_mixed_keep_application_context) ... ok
+test_palmer_heading_changes_only_title_metadata (test_ui_review.UIReview.test_palmer_heading_changes_only_title_metadata) ... ok
+test_passive_renewal_hides_irrelevant_application_field (test_ui_review.UIReview.test_passive_renewal_hides_irrelevant_application_field) ... ok
+test_streamlit_renders_titles_and_relevant_missing_fields (test_ui_review.UIReview.test_streamlit_renders_titles_and_relevant_missing_fields) ... 2026-11-16 13:03:10.355 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-16 13:03:10.558 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_unconfigured_generation_skips_chat_and_error_is_reported (test_ui_review.UIReview.test_unconfigured_generation_skips_chat_and_error_is_reported) ... ok
+test_unknown_title_omitted_and_contract_laws_kept_separate (test_ui_review.UIReview.test_unknown_title_omitted_and_contract_laws_kept_separate) ... ok
+test_actual_six_forms_in_retrieved_context_with_headings (test_review_regressions.ReviewRegressions.test_actual_six_forms_in_retrieved_context_with_headings) ... ok
+test_application_notice_is_not_rejection (test_review_regressions.ReviewRegressions.test_application_notice_is_not_rejection) ... ok
+test_c_default_and_approved_ai_is_not_human_review (test_review_regressions.ReviewRegressions.test_c_default_and_approved_ai_is_not_human_review) ... ok
+test_cached_query_and_fail_closed_missing_cache (test_review_regressions.ReviewRegressions.test_cached_query_and_fail_closed_missing_cache) ... ok
+test_conditional_notice_and_missing_retrieved_context (test_review_regressions.ReviewRegressions.test_conditional_notice_and_missing_retrieved_context) ... ok
+test_conflicting_body_schedule_laws_not_resolved (test_review_regressions.ReviewRegressions.test_conflicting_body_schedule_laws_not_resolved) ... ok
+test_followup_notice_uses_only_available_context (test_review_regressions.ReviewRegressions.test_followup_notice_uses_only_available_context) ... ok
+test_law_subject_exclusions (test_review_regressions.ReviewRegressions.test_law_subject_exclusions) ... ok
+test_negative_and_unless_are_different (test_review_regressions.ReviewRegressions.test_negative_and_unless_are_different) ... ok
+test_not_wishing_to_renew_is_not_application (test_review_regressions.ReviewRegressions.test_not_wishing_to_renew_is_not_application) ... ok
+test_redacted_notice_stays_partial (test_review_regressions.ReviewRegressions.test_redacted_notice_stays_partial) ... ok
+test_six_law_constructions (test_review_regressions.ReviewRegressions.test_six_law_constructions) ... ok
+test_state_rider_scope_not_a_single_final_law (test_review_regressions.ReviewRegressions.test_state_rider_scope_not_a_single_final_law) ... ok
+test_unrelated_termination_deadline_excluded (test_review_regressions.ReviewRegressions.test_unrelated_termination_deadline_excluded) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.921s
+
+OK

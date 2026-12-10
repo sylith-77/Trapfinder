@@ -1,0 +1,139 @@
+{
+  "error": "ReadTimeout",
+  "http_status": null,
+  "server_retry_delay": null,
+  "policy_first_delay_seconds": 2,
+  "status_before_resume": {
+    "state": "running",
+    "observed_active_project_quota": "unknown",
+    "embedding_api_calls_by_status_command": 0,
+    "variants": {
+      "A": {
+        "collection": "trapfinder_gemini_768_a_ba59f09dff05462edbb4dca6",
+        "stored_points": 23824,
+        "total_chunks": 55810,
+        "latest_progress": {
+          "variant": "A",
+          "collection": "trapfinder_gemini_768_a_ba59f09dff05462edbb4dca6",
+          "run_id": "9c40e7de6ee84f98a98071d4f2b5750a",
+          "status": "api_error",
+          "completed": 23824,
+          "total": 55810,
+          "model": {
+            "provider": "Google Gemini Developer API",
+            "name": "gemini-embedding-001",
+            "revision": "001",
+            "dimension": 768,
+            "normalize": "L2",
+            "storage_precision": "float32",
+            "document_task": "RETRIEVAL_DOCUMENT",
+            "query_task": "RETRIEVAL_QUERY",
+            "input_limit": 2048,
+            "count_tokens_content_limit": 1984,
+            "api_version": "v1beta",
+            "client_schema": 1,
+            "token_count_method": "models/gemini-embedding-001:countTokens",
+            "chunk_tokenizer_name": "BAAI/bge-small-en-v1.5",
+            "chunk_tokenizer_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+            "chunk_token_basis": "BGE WordPiece body tokens; NOT Gemini tokens",
+            "chunking_schema": 3,
+            "query_instruction_prefix": ""
+          },
+          "next_batch_start": 23808,
+          "error": {
+            "http_status": null,
+            "status": "ReadTimeout",
+            "retry_at_utc": null
+          },
+          "encoder_stats": {
+            "count_api_calls": 2122,
+            "count_api_seconds": 182.9791712999995,
+            "embedding_api_calls": 33,
+            "embedding_api_seconds": 54.843938099995285,
+            "cache_hits": 26,
+            "new_vectors": 2084,
+            "rate_limit_events": 0,
+            "transient_service_events": 0
+          }
+        }
+      },
+      "B": {
+        "collection": "trapfinder_gemini_768_b_b657cc519b588721ccdac644",
+        "stored_points": 32,
+        "total_chunks": 25540,
+        "latest_progress": {}
+      },
+      "C": {
+        "collection": "trapfinder_gemini_768_c_81b55db24fa6608898fd7b0a",
+        "stored_points": 32,
+        "total_chunks": 16249,
+        "latest_progress": {}
+      }
+    },
+    "preserved_bge_points": 17652,
+    "cached_token_counts_including_probes": 23783,
+    "cached_vectors_including_probes": 23719,
+    "rate_limit_state": {
+      "status": "stopped",
+      "reason": "non_retryable_or_retry_limit",
+      "attempts": 0,
+      "error": {
+        "http_status": null,
+        "status": "ReadTimeout",
+        "retry_at_utc": null
+      },
+      "updated_at_utc": "2026-11-12T05:47:04.278893+00:00"
+    },
+    "last_api_error": {
+      "http_status": null,
+      "status": "ReadTimeout",
+      "retry_at_utc": null
+    }
+  },
+  "progress_before_resume": {
+    "variant": "A",
+    "collection": "trapfinder_gemini_768_a_ba59f09dff05462edbb4dca6",
+    "run_id": "9c40e7de6ee84f98a98071d4f2b5750a",
+    "status": "api_error",
+    "completed": 23824,
+    "total": 55810,
+    "model": {
+      "provider": "Google Gemini Developer API",
+      "name": "gemini-embedding-001",
+      "revision": "001",
+      "dimension": 768,
+      "normalize": "L2",
+      "storage_precision": "float32",
+      "document_task": "RETRIEVAL_DOCUMENT",
+      "query_task": "RETRIEVAL_QUERY",
+      "input_limit": 2048,
+      "count_tokens_content_limit": 1984,
+      "api_version": "v1beta",
+      "client_schema": 1,
+      "token_count_method": "models/gemini-embedding-001:countTokens",
+      "chunk_tokenizer_name": "BAAI/bge-small-en-v1.5",
+      "chunk_tokenizer_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "chunk_token_basis": "BGE WordPiece body tokens; NOT Gemini tokens",
+      "chunking_schema": 3,
+      "query_instruction_prefix": ""
+    },
+    "next_batch_start": 23808,
+    "error": {
+      "http_status": null,
+      "status": "ReadTimeout",
+      "retry_at_utc": null
+    },
+    "encoder_stats": {
+      "count_api_calls": 2122,
+      "count_api_seconds": 182.9791712999995,
+      "embedding_api_calls": 33,
+      "embedding_api_seconds": 54.843938099995285,
+      "cache_hits": 26,
+      "new_vectors": 2084,
+      "rate_limit_events": 0,
+      "transient_service_events": 0
+    }
+  },
+  "first_resume_log": ".local/gemini-build-resume-001.log",
+  "next_resume_log": ".local/gemini-build-resume-002.log"
+}

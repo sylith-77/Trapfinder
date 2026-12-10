@@ -1,0 +1,14 @@
+{
+  "fixed_inputs_unchanged": true,
+  "rubric_unchanged": true,
+  "all_cells_compile": true,
+  "old_m3_active_blocked": [],
+  "files": {
+    "trapfinder.ipynb": "463d355e565cd10afa147cf8134fcb8889c1b14256956c3225b359b84691acc3",
+    "verify.py": "7bc2bd1c326a702cdc495226e4ef72c847b40d6b355dc09b7d9dfd2d93b47774",
+    "streamlit_trapfinder.py": "8e581fe8664417605dbc50aa04fb0dedd4ad4cedbd589a4c0542fb70b9482599",
+    "README.md": "9a04b78e388d4390d0458ca11b99a31e078f6c5fdd608125eaa91ec60ee857d4",
+    ".env.example": "54c28e2a7e2b29c52ba4d002a973b0dded7703cfa6714ab39c88ee8a66c2388b",
+    "compose.yaml": "02b2b590c46d8159148376f068e01b7251cdd7cb91534a88d7cb95d2c9fc4489"
+  }
+}

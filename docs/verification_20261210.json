@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "tests": 35,
+  "failures": 0,
+  "errors": 0,
+  "external_network": "blocked",
+  "local_C_catalog_used": true,
+  "public_checkout_without_catalog": "not claimed to pass all 35",
+  "new_api_calls": 0,
+  "new_fit": 0,
+  "new_performance_evaluation": 0,
+  "requirements_for_this_run": [
+    "Existing CUAD TXT/PDF source",
+    "Existing C384 catalog outside public checkout",
+    "Nonsecret generation URL/model/consent settings from .env.example",
+    "Writable temporary .local directory"
+  ]
+}

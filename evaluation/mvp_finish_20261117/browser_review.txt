@@ -1,0 +1,56 @@
+- banner:
+  - button "Deploy":
+    - generic: Deploy
+  - button:
+- heading "실제 생성 결과 리뷰" [level=1]: 실제 생성 결과 리뷰
+- paragraph: 공개 CUAD 저장 근거와 실제 API 응답입니다. 이 화면은 OCR·검색·모델 API를 호출하지 않습니다.
+- tablist:
+  - tab "자동 갱신":
+    - paragraph: 자동 갱신
+  - tab "준거법" [selected]:
+    - paragraph: 준거법
+- tabpanel "준거법":
+  - paragraph:
+    - strong: 이 계약에는 어느 지역의 법이 적용되나요?
+  - heading "한국어 비교 설명" [level=3]: 한국어 비교 설명
+  - generic: 사용자 계약에서는 적용 법으로 the State of Texas를 규정하고 있으며 F1과 U1에 해당한다. CUAD 계약인 PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement에서는 적용 법으로 the State of New York을 규정하며 F2와 C1E1에 해당한다. 두 계약은 서로 다른 준거법을 가진다.
+  - paragraph: 생성 완료 · 근거 검증
+  - generic "keyboard_arrow_down 설명의 양쪽 근거 확인" [active]:
+    - generic: keyboard_arrow_down
+    - paragraph: 설명의 양쪽 근거 확인
+  - paragraph: U1 / F1 · 내 계약 · U2:0-100:law:24
+  - paragraph: 업로드 2페이지 · 문자 0–100
+  - generic: 적용 법 · the State of Texas
+  - generic: This Agreement shall be governed by and construed in accordance with the laws of the State of Texas.
+  - paragraph: C1E1 / F2 · CUAD cuad-0092a005473605dc3628 · C:cuad-0092a005473605dc3628:11578-13501:law:11617
+  - paragraph: PDF 5페이지 · 원문 문자 11578–13501
+  - generic: 적용 법 · the State of New York
+  - generic: This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York.
+  - heading "내 계약서에서 확인한 내용" [level=3]: 내 계약서에서 확인한 내용
+  - alert:
+    - paragraph: 근거 문구 확인
+  - generic: 적용 법 · the State of Texas
+  - generic: 적용 범위 · 검색 문맥의 계약 조항 · 별도 적용 조건 추론 안 함
+  - paragraph: 업로드 2페이지 · OCR · U2:0-100:law:24
+  - generic: This Agreement shall be governed by and construed in accordance with the laws of the State of Texas.
+  - heading "CUAD 비교 사례" [level=3]: CUAD 비교 사례
+  - paragraph: 조항 문구를 비교하는 참고 사례입니다. 계약 종류가 달라도 참고할 수 있으며 같은 거래 조건을 권장하는 의미는 아닙니다.
+  - generic "keyboard_arrow_down PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement":
+    - generic: keyboard_arrow_down
+    - generic: PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement
+  - generic: cuad-0092a005473605dc3628 · 유형 license
+  - paragraph: CUAD_v1.json#PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement
+  - alert:
+    - paragraph: 근거 문구 확인
+  - paragraph: 준거법 문구 확인
+  - generic: 적용 법 · the State of New York
+  - generic: 적용 범위 · 검색 문맥의 계약 조항 · 별도 적용 조건 추론 안 함
+  - paragraph: "근거 제목: Governing Law · PDF 5페이지 · 원문 문자 11578–13501 · C:cuad-0092a005473605dc3628:11578-13501:law:11617"
+  - generic: Governing Law. This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York. The parties unconditionally and irrevocably consent to the exclusive jurisdiction of the courts located in the State of New York and waive any objection with respect thereto, for the purpose of any action, suit or proceeding arising out of or relating to this Agreement or the transactions contemplated hereby. 5.6. Amendment. This Agreement may not be amended or modified except by an instrument in writing signed by each party hereto. 5.7. No Waiver. The failure of either party to enforce at any time for any period the provisions of or any rights deriving from this Agreement shall not be construed to be a waiver of such provisions or rights or the right of such party thereafter to enforce such provisions, and no waiver shall be binding unless executed in writing by all parties hereto. 5.8. Severability. If any term or other provision of this Agreement is invalid, illegal or incapable of being enforced by any law or public policy, all other terms and provisions of this Agreement shall nevertheless remain in full force and effect so long as the economic or legal substance of the transactions contemplated hereby is not affected in any manner materially adverse to any party. Upon such determination that any term or other provision is invalid, illegal or incapable of being enforced, the parties hereto shall negotiate in good faith to modify this Agreement so as to effect the original intent of the parties as closely as possible in an acceptable manner in order that the transactions contemplated hereby are consummated as originally contemplated to the greatest extent possible. 5.9. Headings. The descriptive headings contained in this Agreement are for convenience of reference only and shall not affect in any way the meaning or interpretation of this Agreement. 5.10. Counterparts.
+  - button "정본 미리보기":
+    - paragraph: 정본 미리보기
+  - heading "사람이 원문에서 확인할 질문" [level=3]: 사람이 원문에서 확인할 질문
+  - list:
+    - listitem: 계약에 적용되는 법과 재판 관할이 각각 어느 조항에 명시되어 있나요?
+  - list:
+    - listitem: 별도 조항이나 부속 문서가 적용 법의 예외를 정하나요?

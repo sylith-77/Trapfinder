@@ -1,0 +1,29 @@
+{
+  "checkpoint_date": "2026-11-12",
+  "source_archive": "Trapfinder_code(2)(2).zip",
+  "checkpoint_embedding_model": "BAAI/bge-m3",
+  "selected_next_embedding_model": "BAAI/bge-small-en-v1.5",
+  "fixed_inputs_sha256": "dcb5eaa370ed45524b94d0a685e3a22f5a05bb7659dc5a9f8cbf60c970b58dc0",
+  "regression_results": {
+    "source_syntax": "pass",
+    "evaluation_partial_single_multi_chunk_capture": "pass",
+    "source_version_and_coordinate_rejection": "pass",
+    "negation_scope_english_law_and_id_regressions": "pass",
+    "south_dakota_reordered_law_and_software_counterexample": "pass",
+    "fixed20_scored_values": {
+      "correct": 20,
+      "total": 20
+    },
+    "ocr_synthetic_images": "pass in earlier checkpoint run",
+    "smoke_fixture_vectors_memory_qdrant": "pass in earlier checkpoint run",
+    "review_retention_when_retrieval_ranges_change": "pass in earlier checkpoint run"
+  },
+  "small_model_benchmark": "pending in user PC Codex",
+  "full_abc_retrieval": "pending in user PC Codex",
+  "production_corpus_embedding_during_packaging": false,
+  "notes": [
+    "Fixed 20 was used during rule development.",
+    "Coverage counts measure any overlap with official spans.",
+    "The snapshot preserves the verified M3 code. The prompt requests migration before inference."
+  ]
+}

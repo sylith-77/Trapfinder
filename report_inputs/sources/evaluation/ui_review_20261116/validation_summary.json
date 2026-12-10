@@ -1,0 +1,40 @@
+{
+  "checked_at_kst": "2026-11-16T13:03:51+09:00",
+  "protected_files_unchanged": true,
+  "protected_count": 19,
+  "unchanged_functions": {
+    "extract_evidence": true,
+    "chunk_text": true,
+    "build_index": true,
+    "SearchIndex": true,
+    "rewrite": true,
+    "search_cases": true,
+    "select_cases": true,
+    "llm_endpoint": true,
+    "structured_chat": true,
+    "response_schema": true,
+    "user_fields": true,
+    "validate_explanation": true,
+    "explain": true
+  },
+  "generation_configuration_presence_only": {
+    "generation_endpoint_configured": false,
+    "generation_model_configured": false,
+    "generation_enabled": false,
+    "own_evidence_opt_in_enabled": false
+  },
+  "new_external_model_api_calls": 0,
+  "new_embeddings": 0,
+  "new_count_tokens_calls": 0,
+  "full_abc_evaluation_run": false,
+  "new_generation_features": false,
+  "zip_created": false,
+  "ocr_test_scope": "user-supplied excerpt text only; no new OCR run",
+  "render_scope": "Streamlit AppTest and a mocked compare-button path; no direct browser inspection",
+  "current_upload_actual_generation_confirmed": false,
+  "related_unit_tests_passed": 21,
+  "fixed_20_clause_tests_correct": 20,
+  "streamlit_health_http": 200,
+  "protected_files_unchanged_after_validation": true,
+  "completed_at_kst": "2026-11-16T13:08:05+09:00"
+}

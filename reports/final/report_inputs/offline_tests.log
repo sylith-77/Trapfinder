@@ -1,0 +1,42 @@
+test_canonical_uncertainty_warning_survives_short_model_prose (test_generation.GenerationTests.test_canonical_uncertainty_warning_survives_short_model_prose) ... ok
+test_deadline_anchors_and_recipient_are_required (test_generation.GenerationTests.test_deadline_anchors_and_recipient_are_required) ... ok
+test_google_key_never_used_for_other_hosts_or_insecure_urls (test_generation.GenerationTests.test_google_key_never_used_for_other_hosts_or_insecure_urls) ... ok
+test_http_body_auth_usage_and_no_redirect_retry (test_generation.GenerationTests.test_http_body_auth_usage_and_no_redirect_retry) ... ok
+test_metadata_identifier_digits_are_not_deadline_values (test_generation.GenerationTests.test_metadata_identifier_digits_are_not_deadline_values) ... ok
+test_no_consent_never_calls_model_and_failures_keep_original_results (test_generation.GenerationTests.test_no_consent_never_calls_model_and_failures_keep_original_results) ... ok
+test_original_model_written_summary_is_preserved (test_generation.GenerationTests.test_original_model_written_summary_is_preserved) ... ok
+test_quotes_are_limited_to_existing_input_and_do_not_mutate_facts (test_generation.GenerationTests.test_quotes_are_limited_to_existing_input_and_do_not_mutate_facts) ... ok
+test_rejection_paraphrase_keeps_notice_purpose (test_generation.GenerationTests.test_rejection_paraphrase_keeps_notice_purpose) ... ok
+test_same_input_model_prompt_reuses_result_and_file_change_clears_cache (test_generation.GenerationTests.test_same_input_model_prompt_reuses_result_and_file_change_clears_cache) ... ok
+test_truncated_response_is_not_shown_as_success (test_generation.GenerationTests.test_truncated_response_is_not_shown_as_success) ... ok
+test_unknown_refs_missing_facts_and_warnings_rejected (test_generation.GenerationTests.test_unknown_refs_missing_facts_and_warnings_rejected) ... ok
+test_unsupported_qualifier_delivery_number_and_jurisdiction_rejected (test_generation.GenerationTests.test_unsupported_qualifier_delivery_number_and_jurisdiction_rejected) ... ok
+test_compare_button_to_mocked_generation_to_visible_claims (test_ui_review.UIReview.test_compare_button_to_mocked_generation_to_visible_claims) ... ok
+test_compare_without_generation_button_does_not_call_model (test_ui_review.UIReview.test_compare_without_generation_button_does_not_call_model) ... ok
+test_conditional_and_mixed_keep_application_context (test_ui_review.UIReview.test_conditional_and_mixed_keep_application_context) ... ok
+test_palmer_heading_changes_only_title_metadata (test_ui_review.UIReview.test_palmer_heading_changes_only_title_metadata) ... ok
+test_passive_renewal_hides_irrelevant_application_field (test_ui_review.UIReview.test_passive_renewal_hides_irrelevant_application_field) ... ok
+test_streamlit_renders_titles_and_relevant_missing_fields (test_ui_review.UIReview.test_streamlit_renders_titles_and_relevant_missing_fields) ... 2026-11-17 19:26:44.633 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-17 19:26:44.775 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_unconfigured_generation_skips_chat_and_error_is_reported (test_ui_review.UIReview.test_unconfigured_generation_skips_chat_and_error_is_reported) ... ok
+test_unknown_title_omitted_and_contract_laws_kept_separate (test_ui_review.UIReview.test_unknown_title_omitted_and_contract_laws_kept_separate) ... ok
+test_actual_six_forms_in_retrieved_context_with_headings (test_review_regressions.ReviewRegressions.test_actual_six_forms_in_retrieved_context_with_headings) ... ok
+test_application_notice_is_not_rejection (test_review_regressions.ReviewRegressions.test_application_notice_is_not_rejection) ... ok
+test_c_default_and_approved_ai_is_not_human_review (test_review_regressions.ReviewRegressions.test_c_default_and_approved_ai_is_not_human_review) ... ok
+test_cached_query_and_fail_closed_missing_cache (test_review_regressions.ReviewRegressions.test_cached_query_and_fail_closed_missing_cache) ... ok
+test_conditional_notice_and_missing_retrieved_context (test_review_regressions.ReviewRegressions.test_conditional_notice_and_missing_retrieved_context) ... ok
+test_conflicting_body_schedule_laws_not_resolved (test_review_regressions.ReviewRegressions.test_conflicting_body_schedule_laws_not_resolved) ... ok
+test_followup_notice_uses_only_available_context (test_review_regressions.ReviewRegressions.test_followup_notice_uses_only_available_context) ... ok
+test_law_subject_exclusions (test_review_regressions.ReviewRegressions.test_law_subject_exclusions) ... ok
+test_negative_and_unless_are_different (test_review_regressions.ReviewRegressions.test_negative_and_unless_are_different) ... ok
+test_not_wishing_to_renew_is_not_application (test_review_regressions.ReviewRegressions.test_not_wishing_to_renew_is_not_application) ... ok
+test_redacted_notice_stays_partial (test_review_regressions.ReviewRegressions.test_redacted_notice_stays_partial) ... ok
+test_six_law_constructions (test_review_regressions.ReviewRegressions.test_six_law_constructions) ... ok
+test_state_rider_scope_not_a_single_final_law (test_review_regressions.ReviewRegressions.test_state_rider_scope_not_a_single_final_law) ... ok
+test_unrelated_termination_deadline_excluded (test_review_regressions.ReviewRegressions.test_unrelated_termination_deadline_excluded) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 3.046s
+
+OK
