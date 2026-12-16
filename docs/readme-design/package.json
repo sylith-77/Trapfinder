@@ -1,0 +1,10 @@
+{
+  "name": "trapfinder-readme-design",
+  "private": true,
+  "scripts": {
+    "render": "node export.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
